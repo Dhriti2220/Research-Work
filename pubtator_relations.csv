@@ -1,0 +1,68 @@
+PMID,RelationType,Score,Variant,Variant_ID,Disease,Disease_ID
+3077368,Positive_Correlation,0.9934,rs11686474,RS#:11686474;CorrespondingGene:2492,Premature Birth,MESH:D047928
+3077368,Positive_Correlation,0.9911,rs12473870,RS#:12473870;CorrespondingGene:2492,Premature Birth,MESH:D047928
+3077368,Positive_Correlation,0.9914,rs11680730,RS#:11680730;CorrespondingGene:2492,Premature Birth,MESH:D047928
+4305174,Association,0.9627,rs941576,RS#:941576;CorrespondingGene:55384,Diabetes Mellitus Type 1,MESH:D003922
+16642433,Negative_Correlation,0.9981,rs2297660,RS#:2297660;CorrespondingGene:7804,Fetal Growth Retardation,MESH:D005317
+40699670,Positive_Correlation,0.8228,rs895819,RS#:895819;CorrespondingGene:407018,Abortion Habitual,MESH:D000026
+40699670,Positive_Correlation,0.9532,rs895819,RS#:895819;CorrespondingGene:407018,Abortion Spontaneous,MESH:D000022
+40699670,Association,0.7228,rs895819,RS#:895819;CorrespondingGene:407018,Abortion Spontaneous,MESH:D000022
+40699670,Positive_Correlation,0.9989,rs895819,RS#:895819;CorrespondingGene:407018,Abortion Habitual,MESH:D000026
+31035118,Positive_Correlation,0.7588,rs7208505,RS#:7208505;CorrespondingGene:348235,Premature Birth,MESH:D047928
+31035118,Positive_Correlation,0.5457,rs7208505,RS#:7208505;CorrespondingGene:348235,Anxiety,MESH:D001007
+40402322,Positive_Correlation,0.9989,rs7208505,RS#:7208505;CorrespondingGene:348235,Premature Birth,MESH:D047928
+40113473,Association,0.4351,rs881883,RS#:881883,Premature Birth,MESH:D047928
+40113473,Negative_Correlation,0.9967,rs9810888,RS#:9810888;CorrespondingGene:776,Premature Birth,MESH:D047928
+40113473,Negative_Correlation,0.9981,rs9810888,RS#:9810888;CorrespondingGene:776,Premature Birth,MESH:D047928
+40113473,Negative_Correlation,0.4412,rs1045958,RS#:1045958;CorrespondingGene:776,Premature Birth,MESH:D047928
+40234718,Association,0.9373,rs1942386,RS#:1942386;CorrespondingGene:100505776,Premature Birth,MESH:D047928
+40234718,Association,0.583,rs854552,RS#:854552;CorrespondingGene:5444,Premature Birth,MESH:D047928
+40234718,Positive_Correlation,0.7237,rs4966038,RS#:4966038;CorrespondingGene:3480,Premature Birth,MESH:D047928
+40234718,Association,0.8915,rs5742612,RS#:5742612;CorrespondingGene:3479,Premature Birth,MESH:D047928
+39456973,Negative_Correlation,0.9964,rs2963463,RS#:2963463,Premature Birth,MESH:D047928
+39519264,Positive_Correlation,0.7578,rs11568820,RS#:11568820,Premature Birth,MESH:D047928
+39519264,Positive_Correlation,0.322,rs2228570,RS#:2228570;CorrespondingGene:7421,Premature Birth,MESH:D047928
+39620886,Positive_Correlation,0.9609,rs1800629,RS#:1800629;CorrespondingGene:7124,Premature Birth,MESH:D047928
+10804443,Association,0.9748,rs2074351,RS#:2074351;CorrespondingGene:5444,Premature Birth,MESH:D047928
+10804443,Positive_Correlation,0.8155,rs2074351,RS#:2074351;CorrespondingGene:5444,Toxoplasmosis,MESH:D014123
+10690348,Positive_Correlation,0.996,rs13151645,RS#:13151645;CorrespondingGene:101929071,Premature Birth,MESH:D047928
+10686439,Positive_Correlation,0.999,rs2485579,RS#:2485579;CorrespondingGene:6262,Premature Birth,MESH:D047928
+10686439,Negative_Correlation,0.5022,rs7903957,RS#:7903957;CorrespondingGene:143098,Premature Birth,MESH:D047928
+38009059,Negative_Correlation,0.9988,rs8997,RS#:8997;CorrespondingGene:9636,Premature Birth,MESH:D047928
+38009059,Negative_Correlation,0.9986,rs1921,RS#:1921;CorrespondingGene:9636,Premature Birth,MESH:D047928
+38009059,Negative_Correlation,0.9989,rs4615788,RS#:4615788;CorrespondingGene:9636,Premature Birth,MESH:D047928
+32124801,Association,0.997,rs4742076,RS#:4742076;CorrespondingGene:101929382,Preterm Premature Rupture of the Membranes,MESH:C563032
+32124801,Association,0.5895,rs1800896,RS#:1800896;CorrespondingGene:3586,Premature Birth,MESH:D047928
+32124801,Association,0.9936,rs1800872,RS#:1800872;CorrespondingGene:3586,Preterm Premature Rupture of the Membranes,MESH:C563032
+32124801,Association,0.9971,rs1800896,RS#:1800896;CorrespondingGene:3586,Preterm Premature Rupture of the Membranes,MESH:C563032
+32124801,Association,0.9925,rs1800629,RS#:1800629;CorrespondingGene:7124,Preterm Premature Rupture of the Membranes,MESH:C563032
+32124801,Association,0.9935,rs1143627,RS#:1143627;CorrespondingGene:3553,Preterm Premature Rupture of the Membranes,MESH:C563032
+32124801,Association,0.9969,rs3758239,RS#:3758239,Preterm Premature Rupture of the Membranes,MESH:C563032
+9777867,Positive_Correlation,0.9428,rs35954793,RS#:35954793;CorrespondingGene:2250,Pregnancy Complications,MESH:D011248
+9777867,Positive_Correlation,0.9985,rs10882398,RS#:10882398;CorrespondingGene:51196,Hypertension Pregnancy-Induced,MESH:D046110
+9777867,Positive_Correlation,0.9987,rs35954793,RS#:35954793;CorrespondingGene:2250,Hypertension Pregnancy-Induced,MESH:D046110
+9777867,Positive_Correlation,0.9985,rs167479,RS#:167479;CorrespondingGene:57139,Hypertension Pregnancy-Induced,MESH:D046110
+9777867,Positive_Correlation,0.5267,rs2963457,RS#:2963457,Pregnancy Complications,MESH:D011248
+9777867,Positive_Correlation,0.8557,rs10882398,RS#:10882398;CorrespondingGene:51196,Pregnancy Complications,MESH:D011248
+9777867,Positive_Correlation,0.9923,rs2963457,RS#:2963457,Premature Birth,MESH:D047928
+9777867,Positive_Correlation,0.9709,rs36090025,RS#:36090025;CorrespondingGene:6934,Diabetes Gestational,MESH:D016640
+9777867,Association,0.411,rs35954793,RS#:35954793;CorrespondingGene:2250,Pre-Eclampsia,MESH:D011225
+9777867,Positive_Correlation,0.982,rs10830963,RS#:10830963;CorrespondingGene:4544,Diabetes Gestational,MESH:D016640
+34102513,Association,0.5299,rs5743836,RS#:5743836;CorrespondingGene:54106,Pregnancy Complications,MESH:D011248
+29309889,Association,0.9526,rs3918242,RS#:3918242;CorrespondingGene:4318,Pre-Eclampsia,MESH:D011225
+29309889,Association,0.9956,rs3918242,RS#:3918242;CorrespondingGene:4318,Endometriosis,MESH:D004715
+29309889,Association,0.974,rs3918242,RS#:3918242;CorrespondingGene:4318,Adenomyosis,MESH:D062788
+26592644,Association,0.948,rs1801133,RS#:1801133;CorrespondingGene:4524,Pregnancy Complications,MESH:D011248
+26592644,Association,0.8444,rs11091046,RS#:11091046;CorrespondingGene:186,Pregnancy Complications,MESH:D011248
+26592644,Association,0.8238,rs5918,RS#:5918;CorrespondingGene:3690,Pregnancy Complications,MESH:D011248
+26592644,Association,0.7239,rs6025,RS#:6025;CorrespondingGene:2153,Pregnancy Complications,MESH:D011248
+26592644,Association,0.8821,rs1801133,RS#:1801133;CorrespondingGene:4524,Pregnancy Complications,MESH:D011248
+26592644,Positive_Correlation,0.7649,rs854560,RS#:854560;CorrespondingGene:5444,Pregnancy Complications,MESH:D011248
+26592644,Association,0.9303,rs1799889,RS#:1799889;CorrespondingGene:5054,Pregnancy Complications,MESH:D011248
+26592644,Association,0.9214,rs854560,RS#:854560;CorrespondingGene:5444,Pregnancy Complications,MESH:D011248
+26592644,Association,0.8906,rs4818,RS#:4818;CorrespondingGene:1312,Pregnancy Complications,MESH:D011248
+26592644,Association,0.9573,rs11178997,RS#:11178997;CorrespondingGene:121278,Pregnancy Complications,MESH:D011248
+26592644,Association,0.6896,rs4818,RS#:4818;CorrespondingGene:1312,Pregnancy Complications,MESH:D011248
+26592644,Association,0.9011,rs11091046,RS#:11091046;CorrespondingGene:186,Pregnancy Complications,MESH:D011248
+22642978,Association,0.6126,rs1799963,RS#:1799963;CorrespondingGene:2147,Pregnancy Complications,MESH:D011248
+3516066,Association,0.9991,rs1051730,RS#:1051730;CorrespondingGene:1136,Smoke Inhalation Injury,MESH:D015208

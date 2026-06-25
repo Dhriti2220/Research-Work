@@ -1,0 +1,3549 @@
+Identifier,Entity
+MESH:C000631768,neuropsychiatric illness
+MESH:C000657744,HICM
+MESH:C000705967,multisystem inflammatory syndrome
+MESH:C000718087,MIS
+MESH:C000718787,amyloid
+MESH:C000719188,height and weight
+MESH:C000719191,injury to people or property
+MESH:C000719195,injection drug
+MESH:C000719196,BIPOC
+MESH:C000719197,LTPA
+MESH:C000719203,PHM
+MESH:C000719205,DLRMC
+MESH:C000719206,bacteria
+MESH:C000719212,fearful temperament
+MESH:C000719213,loss of loved one
+MESH:C000719215,-being
+MESH:C000719218,COST
+MESH:C000719328,smokers
+MESH:C000719624,FIRS
+MESH:C000721267,digital malformation
+MESH:C000721289,underdevelopment of pelvis
+MESH:C000721355,hang-ups
+MESH:C000721848,hypoglycemic
+MESH:C000721947,enamel opacities and hypoplasia
+MESH:C000722848,SSDMF
+MESH:C000726607,photopsia
+MESH:C000726750,temple syndrome
+MESH:C000726767,upper airway abnormalities
+MESH:C000726808,Generalized Anxiety Disorder
+MESH:C483999,CHA/Ps
+MESH:C531604,visual deterioration
+MESH:C531622,lupus anticoagulant
+MESH:C531633,biotin deficiency
+MESH:C531736,persistent malaria
+MESH:C531766,WMGS
+MESH:C531777,chromaffinoma
+MESH:C531783,gluteal pain
+MESH:C531816,ADA-deficient
+MESH:C531821,bacteraemia
+MESH:C531841,inflamed
+MESH:C531854,CEH
+MESH:C535280,ACTH/cortisol deficiency
+MESH:C535290,mHD
+MESH:C535296,SLOH
+MESH:C535297,respiratory papillomatosis
+MESH:C535298,PC
+MESH:C535310,HAD
+MESH:C535313,CCC
+MESH:C535314,3 M syndrome
+MESH:C535317,Jacob's syndrome
+MESH:C535318,SEs
+MESH:C535325,PTS
+MESH:C535326,skeletal developmental abnormalities of the hands
+MESH:C535331,AAS
+MESH:C535334,ABCD
+MESH:C535351,CAPOs
+MESH:C535377,CCPF
+MESH:C535387,PPD
+MESH:C535395,"Anomalies de la Grossesse, l'Infertilite"
+MESH:C535396,AO
+MESH:C535434,LOM
+MESH:C535456,CMO
+MESH:C535460,Anderson syndrome
+MESH:C535464,conotruncal defects
+MESH:C535466,neonatal seizures
+MESH:C535468,copper deficiency
+MESH:C535469,"respiratoria, renal, hepatica, neurologica"
+MESH:C535470,OXPHOS deficiency
+MESH:C535473,MLP
+MESH:C535474,CDA
+MESH:C535500,SWS
+MESH:C535503,premature epiphyseal closure
+MESH:C535507,May-Hegglin Anomaly
+MESH:C535508,O.
+MESH:C535509,neutrophil extracellular
+MESH:C535515,PNG
+MESH:C535520,MODY5
+MESH:C535531,lumbar deformation
+MESH:C535534,urinary or skeletal anomalies
+MESH:C535541,EVERY TEAM MEMBER
+MESH:C535542,teratogenic
+MESH:C535544,CIET
+MESH:C535556,circumference
+MESH:C535562,cavum septum pellucidum
+MESH:C535569,child abuse
+MESH:C535571,delayed sexual maturation
+MESH:C535576,congenital or valvular heart disease
+MESH:C535586,OSA
+MESH:C535590,pneumopathies
+MESH:C535600,noradrenaline deficiency
+MESH:C535607,TORCH infections
+MESH:C535613,Aziz
+MESH:C535645,Diamond-
+MESH:C535647,bloating
+MESH:C535655,CT
+MESH:C535672,CAP
+MESH:C535675,MS
+MESH:C535679,SCAP
+MESH:C535682,dilated right ventricle
+MESH:C535683,NC
+MESH:C535687,Roberts syndrome
+MESH:C535694,MH
+MESH:C535700,Mesenchymal dysplasias
+MESH:C535708,"kidney, heart, liver, lung, intestine & bladder"
+MESH:C535718,Dubowitz syndrome
+MESH:C535720,duodenal atresia
+MESH:C535726,DMC
+MESH:C535727,hepatosplenomegaly
+MESH:C535733,ANR-22-CE37
+MESH:C535741,ice
+MESH:C535742,ORCID iDs
+MESH:C535750,IL-CS
+MESH:C535758,congenital heart block
+MESH:C535761,idiopathic nephrotic syndrome
+MESH:C535764,human chorionic gonadotropin
+MESH:C535780,SCT
+MESH:C535781,Jarcho-Levin syndrome
+MESH:C535802,maladie universelle et complementaire
+MESH:C535809,neurodevelopmental alterations
+MESH:C535811,Mo deficiencies
+MESH:C535815,Chronic Neutropenia
+MESH:C535817,Atopic eruption of pregnancy
+MESH:C535824,pseudoangiomatous stromal hyperplasia
+MESH:C535842,Chronic autoimmune thyroiditis
+MESH:C535844,pterygia
+MESH:C535847,AEC
+MESH:C535850,skeletal malformations
+MESH:C535853,congenital cardiac malformations
+MESH:C535856,cranial-facial and distal limb malformation
+MESH:C535858,skeletal dysplasias
+MESH:C535880,Johanson-Blizzard syndrome
+MESH:C535887,DAT
+MESH:C535918,CES
+MESH:C535922,ophthalmic complications
+MESH:C535932,intrahepatic cholestasis of pregnancy
+MESH:C535937,TC
+MESH:C535944,Cause
+MESH:C535955,MD
+MESH:C535959,macular pigment mottling
+MESH:C535964,type I collagenopathy
+MESH:C535974,CAVC
+MESH:C535979,21-hydroxylase deficiency
+MESH:C535984,Vas
+MESH:C535986,renal anomalies
+MESH:C535992,De Sanctis-Cacchione syndrome
+MESH:C536008,Triple-A syndrome
+MESH:C536012,ligament laxity
+MESH:C536013,CHILDBEARING WOMEN
+MESH:C536017,achondrogenesis type IB
+MESH:C536029,Crash
+MESH:C536030,diminished muscle mass
+MESH:C536031,massa
+MESH:C536042,Osteogenesis imperfecta type II
+MESH:C536044,fase II e III
+MESH:C536057,lethality
+MESH:C536063,OPS
+MESH:C536065,Rubenstein-Taybi syndrome
+MESH:C536106,muscle hypertrophy
+MESH:C536108,N
+MESH:C536116,Sparse
+MESH:C536133,Meckel's death
+MESH:C536143,MMR
+MESH:C536156,dietary retinol deficiency
+MESH:C536170,DD
+MESH:C536176,mutase deficiency
+MESH:C536187,congenital cardiopathy
+MESH:C536189,cleft deformity
+MESH:C536190,EEM
+MESH:C536203,neuro-developmental or behavioural defects
+MESH:C536209,CD
+MESH:C536211,CCA
+MESH:C536214,contraction
+MESH:C536215,PEDIATRIC DISEASES
+MESH:C536223,vessels
+MESH:C536227,hematopoiesis
+MESH:C536231,premature cervical dilation and
+MESH:C536238,MBP
+MESH:C536239,Diaper dermatitis
+MESH:C536245,Non-dystrophic myotonias
+MESH:C536267,Radio-Tartaglia syndrome
+MESH:C536271,premature delivery
+MESH:C536293,vermis agenesis
+MESH:C536301,ANS
+MESH:C536309,choroidal and retinal pigmented epithelium absence
+MESH:C536329,PFC
+MESH:C536350,DEPLETION
+MESH:C536353,VLCADD
+MESH:C536356,haemolytic disease
+MESH:C536357,Hypochromic Microcytic Anemia
+MESH:C536373,incomplete fusion of the lip and/or palate
+MESH:C536375,tooth cementum annuli
+MESH:C536376,Annular pancreas
+MESH:C536378,brittle dystrophic nails
+MESH:C536382,ROP
+MESH:C536384,face
+MESH:C536386,congenital facial malformations
+MESH:C536394,alloimmune
+MESH:C536395,HSV
+MESH:C536397,neonatal lupus
+MESH:C536408,neural crest malformations
+MESH:C536411,PROTECT
+MESH:C536414,ALT
+MESH:C536424,X-linked
+MESH:C536426,X-linked (XL) P
+MESH:C536428,clavicular fracture
+MESH:C536447,HCNC
+MESH:C536453,CDHS
+MESH:C536457,mutilation
+MESH:C536480,Anomalies of the urinary system
+MESH:C536482,renal agenesis/hypoplasia
+MESH:C536483,obstructive uropathy
+MESH:C536486,1C
+MESH:C536494,uveal melanoma
+MESH:C536495,VACTERL
+MESH:C536496,AOF
+MESH:C536503,structural anomaly
+MESH:C536522,vacuolar degeneration
+MESH:C536528,Pit
+MESH:C536551,dental dysplasia
+MESH:C536560,LCFA
+MESH:C536561,malodorous discharge
+MESH:C536589,ALT
+MESH:C536590,alveolar-capillary dysplasia
+MESH:C536600,LCA
+MESH:C536612,thyrotoxicosis factitia
+MESH:C536647,Fetal akinesia deformation sequence
+MESH:C536648,Usher or Pendred syndromes
+MESH:C536649,micropenis
+MESH:C536657,NETs
+MESH:C536677,snowflake vitreoretinal degeneration
+MESH:C536681,placental micro- and/or macro-vascular thrombosis
+MESH:C536682,aneuplodies
+MESH:C536693,intellectual as well as adaptive deficits
+MESH:C536703,MCS
+MESH:C536704,gross motor dysfunction
+MESH:C536711,self-limiting disease
+MESH:C536732,Dup
+MESH:C536735,Gut lesions
+MESH:C536747,drought
+MESH:C536749,sensory deafness
+MESH:C536761,AL disease
+MESH:C536766,LBR
+MESH:C536773,primary and secondary syphilis
+MESH:C536778,MVM
+MESH:C536780,T cell abnormalities
+MESH:C536793,21q deletion syndrome
+MESH:C536801,TL
+MESH:C536816,NM
+MESH:C536826,fFN
+MESH:C536827,vagal balance
+MESH:C536830,glucose transport deficit
+MESH:C536832,glutamine insufficiency
+MESH:C536833,GA
+MESH:C536875,neurodevelopmental perturbations
+MESH:C536897,oedema
+MESH:C536900,TM
+MESH:C536903,hypoplastic thumb
+MESH:C536905,TECs
+MESH:C536911,MTC
+MESH:C536914,medullary thyroid carcinoma
+MESH:C536924,TMC
+MESH:C536928,mismatch
+MESH:C536938,umbilical cord
+MESH:C536942,tarps
+MESH:C536943,B2
+MESH:C536965,depressive tendencies
+MESH:C536974,Town-UHE-Ps
+MESH:C536980,TEC
+MESH:C537004,LAC
+MESH:C537005,C5-deficient
+MESH:C537024,ossification retardation
+MESH:C537027,lipoid CAH
+MESH:C537047,MCT8 deficiency
+MESH:C537048,testicular dysgenesis syndrome (TDS) disorders
+MESH:C537090,bilateral clinodactyly
+MESH:C537094,NBS
+MESH:C537104,BO
+MESH:C537113,Vulval carcinoma
+MESH:C537115,fontanel
+MESH:C537153,3-
+MESH:C537159,ABR
+MESH:C537182,VF
+MESH:C537185,Pierson syndrome
+MESH:C537189,III (A
+MESH:C537199,spasmodic cough
+MESH:C537206,CVH
+MESH:C537207,cheese
+MESH:C537210,Bart's disease
+MESH:C537221,Caudal regression syndrome
+MESH:C537225,Sacrococcygeal cyst
+MESH:C537232,clenched hands
+MESH:C537239,low-set ears
+MESH:C537243,"pancreatic, prostate and breast cancer"
+MESH:C537244,atrophy of the testis and seminal vesicle
+MESH:C537247,JH
+MESH:C537248,TSAT
+MESH:C537255,PGL
+MESH:C537262,HP
+MESH:C537267,LMD
+MESH:C537270,full-blown syndrome
+MESH:C537271,voiding and defecatory dysfunction
+MESH:C537296,GCT
+MESH:C537297,OFGs
+MESH:C537310,intrusion
+MESH:C537312,NorPD
+MESH:C537327,short
+MESH:C537337,mineral deficiencies
+MESH:C537340,dysmorphia
+MESH:C537346,mesangial dysplasia
+MESH:C537348,mesomelia-synostoses syndrome
+MESH:C537354,ND
+MESH:C537358,acidemia
+MESH:C537363,IKIDS
+MESH:C537366,ML
+MESH:C537371,mullerian duct abnormalities
+MESH:C537377,Escobar syndrome
+MESH:C537402,dental alterations
+MESH:C537419,LP
+MESH:C537422,AME
+MESH:C537436,aromatase deficiency
+MESH:C537437,DDC
+MESH:C537441,cleft Other anomalies
+MESH:C537445,Kaiser-Myer
+MESH:C537462,colobomatous-
+MESH:C537489,sternal abnormalities
+MESH:C537491,LTFU
+MESH:C537495,UEPA
+MESH:C537501,SMD
+MESH:C537510,neonatal lethality
+MESH:C537512,craniofacial dysmorphism
+MESH:C537523,retardation of bone maturation
+MESH:C537533,Seckel syndrome
+MESH:C537537,deficient in tyrosine hydroxylase
+MESH:C537538,LLSCS
+MESH:C537540,genital hypoplasia
+MESH:C537560,MIC-CAP syndrome
+MESH:C537568,"trouble with ""nerves"
+MESH:C537569,AM
+MESH:C537571,asphyxiated
+MESH:C537575,tired
+MESH:C537577,premature and low birth weight
+MESH:C537613,Rib agenesis
+MESH:C537629,IR
+MESH:C537633,PTD
+MESH:C537668,lethal malformations
+MESH:C537676,LGB
+MESH:C537680,gene
+MESH:C537685,pubertal problems
+MESH:C537705,MAKING ALGORITHM FOR
+MESH:C537730,", II, and"
+MESH:C537732,gum swelling
+MESH:C537734,MOD
+MESH:C537754,limb defects
+MESH:C537767,facial cleft
+MESH:C537769,limb anomaly
+MESH:C537770,LR
+MESH:C537775,anterior segment dysgenesis
+MESH:C537779,Type I antithrombin (AT) deficiency
+MESH:C537786,CPA
+MESH:C537791,AD
+MESH:C537814,monosomy of chromosome 15
+MESH:C537822,maternal uniparental disomy of chromosome 7
+MESH:C537835,NC
+MESH:C537845,non-syndromic hearing loss
+MESH:C537849,ND
+MESH:C537863,falls
+MESH:C537866,CROSS-REGULATION
+MESH:C537875,laryngeal cleft
+MESH:C537884,DP
+MESH:C537904,MELAA
+MESH:C537905,intracranial calcification
+MESH:C537914,skeletal maturation
+MESH:C537921,akinesia
+MESH:C537922,fetal hydantoin syndrome
+MESH:C537923,FGS
+MESH:C537931,du
+MESH:C537942,"trisomy 2, 7, 8, 10,"
+MESH:C537945,diplegic cerebral palsy
+MESH:C537952,RHINE
+MESH:C537955,GAD-7
+MESH:C537957,Acute fatty liver of pregnancy
+MESH:C537962,amenorrhoea
+MESH:C537963,calvarial and pulmonary hypoplasia
+MESH:C537966,Descriptio monstrorum nonnullorum cum corollariis anatomico-physiologicis
+MESH:C537984,IC
+MESH:C537985,ID
+MESH:C537989,CMT
+MESH:C538010,labia elongation
+MESH:C538011,obliterative vasculopathy
+MESH:C538028,"trisomy 9, 16, and 22"
+MESH:C538041,trisomy 16
+MESH:C538043,maternal uniparental disomy for chromosome 16
+MESH:C538052,adult metabolic syndrome
+MESH:C538059,maldevelopment in
+MESH:C538089,OPD
+MESH:C538104,PYRAMID
+MESH:C538105,tetrasomy 12p
+MESH:C538106,CM-W
+MESH:C538109,agenesis of pancreas
+MESH:C538133,LDH
+MESH:C538142,AI
+MESH:C538144,nonunion of a
+MESH:C538157,EOS
+MESH:C538175,LARGE SCALE DATA
+MESH:C538178,acrodermatitis enteropathica
+MESH:C538184,AFD
+MESH:C538190,neurological involvement
+MESH:C538196,joint fusions
+MESH:C538209,DNBC
+MESH:C538212,hypercalciuric nephrolithiasis
+MESH:C538215,misshapen
+MESH:C538225,birth trauma to scalp
+MESH:C538236,II pneumocyte hyperplasia
+MESH:C538243,XAI
+MESH:C538254,obstetric anal sphincter injury
+MESH:C538260,SI
+MESH:C538268,auditory neuropathy
+MESH:C538273,enteropathy
+MESH:C538276,urban
+MESH:C538281,congenital ichthyosis
+MESH:C538292,trisomy 10
+MESH:C538294,trisomy of chromosome 11
+MESH:C538306,tetrasomy 18p
+MESH:C538310,C19MC
+MESH:C538319,DPC
+MESH:C538324,HL
+MESH:C538328,monocytosis
+MESH:C538329,sparing
+MESH:C538335,thin corpus callosum
+MESH:C538343,AIAN
+MESH:C538344,NN
+MESH:C538387,association abnormality
+MESH:C538388,insertion
+MESH:C538389,hypertrichosis lanuginosa
+MESH:C538397,ANM
+MESH:C538424,HI
+MESH:C538437,lymphoproliferative/auto-immune disease
+MESH:C538458,"haematologic, endocrine, cardiac, renal, immune, and pulmonary abnormalities"
+MESH:C538511,UOL
+MESH:C538521,Distractibility
+MESH:C538543,preeclamptic
+MESH:C538557,Morelos- Jurisdiccion 1
+MESH:C538657,epicanthus
+MESH:C538682,EOGBS
+MESH:C540694,inherited thrombophilias
+MESH:C548016,polycythaemia
+MESH:C553654,pulmonary surfactant deficiency
+MESH:C557815,ORA
+MESH:C557821,facial anomalies
+MESH:C557826,Matrix metalloproteinase-9 deficiency
+MESH:C557827,IDI/10
+MESH:C562377,CNBC
+MESH:C562385,HANDLING
+MESH:C562390,humoral immune deficiency
+MESH:C562393,CMM
+MESH:C562399,diabetic keratopathy
+MESH:C562441,multiple atresia
+MESH:C562442,UC
+MESH:C562451,intracardiac shunts
+MESH:C562456,malrotation
+MESH:C562465,specific phobia
+MESH:C562470,DIP
+MESH:C562478,X-linked hypogammaglobulinemia
+MESH:C562515,Child
+MESH:C562538,Gaps
+MESH:C562543,GNN
+MESH:C562548,fractured clavicle
+MESH:C562565,uterine anomaly
+MESH:C562568,cerebellar hypoplasia
+MESH:C562576,SA
+MESH:C562580,IPHS
+MESH:C562602,carbohydrate intolerance
+MESH:C562618,Acute hepatic porphyria
+MESH:C562672,TNM
+MESH:C562694,idiopathic generalized epilepsy
+MESH:C562704,hormonal dysfunction
+MESH:C562709,defective insulin
+MESH:C562717,Rh incompatibility
+MESH:C562718,red
+MESH:C562719,TN
+MESH:C562735,ossification
+MESH:C562753,NB
+MESH:C562757,MR
+MESH:C562760,congenital or genetical malformations
+MESH:C562772,Maturity-onset diabetes of the young
+MESH:C562785,idiopathic hypogonadotropic hypogonadism
+MESH:C562799,folate deficiency
+MESH:C562812,Carn.a
+MESH:C562830,ductus venosus
+MESH:C562832,pulmonary atresia with intact ventricular septum
+MESH:C562865,HIT
+MESH:C562903,Tail pinch
+MESH:C562924,DDD
+MESH:C562937,hypochondroplasia
+MESH:C562941,telecanthus
+MESH:C562942,aortic calcification
+MESH:C562950,soft palate
+MESH:C562952,agenesis of caudal vertebrae
+MESH:C562992,pulmonary hypoplasia
+MESH:C562993,PHC
+MESH:C563010,neutrophilia
+MESH:C563013,inferior vena cava syndrome
+MESH:C563015,preauricular appendage
+MESH:C563032,preterm pre-labour rupture of membranes
+MESH:C563034,BMO
+MESH:C563037,ankylosis of the sacroiliac joints
+MESH:C563051,EDS
+MESH:C563172,panhypopituitarism
+MESH:C563195,extraskeletal calcification
+MESH:C563236,TGCT
+MESH:C563237,cystic lung disease
+MESH:C563239,PH IVS type II.RV
+MESH:C563242,intrinsic tolerance deficiency
+MESH:C563315,hyperextension
+MESH:C563322,transient neonatal diabetes mellitus
+MESH:C563375,SNM
+MESH:C563429,extragenital malformations
+MESH:C563443,VA
+MESH:C563475,extremely
+MESH:C563479,Fe deficient erythropoiesis
+MESH:C563519,alimentary disorder
+MESH:C563551,transient tachypnoea of
+MESH:C563569,CARDIA
+MESH:C563592,ossification delay
+MESH:C563594,UHC
+MESH:C563602,MBL deficiency
+MESH:C563613,lumbar hyperlordosis
+MESH:C563618,lipoprotein abnormalities
+MESH:C563627,TL
+MESH:C563636,web
+MESH:C563661,renal and urinary conditions
+MESH:C563663,impairments in social interaction
+MESH:C563665,ECS
+MESH:C563674,SGA-6
+MESH:C563710,rhegmatogenous retinal detachment
+MESH:C563718,MFM
+MESH:C563719,GMs
+MESH:C563733,intimate partner violence
+MESH:C563757,stage IIa2
+MESH:C563783,striatal dysfunction
+MESH:C563812,28 weeks
+MESH:C563867,WINROP
+MESH:C563884,32
+MESH:C563897,IDH
+MESH:C563907,sinus rhythms
+MESH:C563928,SSD
+MESH:C563929,ORIP
+MESH:C563933,MODY3
+MESH:C563950,BH
+MESH:C563984,atrial dilation
+MESH:C563990,CARASIL
+MESH:C564019,villous atrophy
+MESH:C564054,midline defect
+MESH:C564093,CMA
+MESH:C564098,mWHO
+MESH:C564101,CMC
+MESH:C564108,bipolar affective disorder
+MESH:C564127,GT-1a
+MESH:C564133,atopy
+MESH:C564194,alpha globin chain deficiency
+MESH:C564200,EFFECTS OF HO-1
+MESH:C564219,MODY2
+MESH:C564221,GC
+MESH:C564254,malformations
+MESH:C564258,MICAD
+MESH:C564269,impaired gait velocity
+MESH:C564275,neutrophil-
+MESH:C564286,zinc deficiency
+MESH:C564306,perinatal diseases
+MESH:C564320,NI
+MESH:C564321,CAA
+MESH:C564336,hypercholanemia
+MESH:C564352,IPD
+MESH:C564424,genitourinary tract infection
+MESH:C564479,ISS
+MESH:C564499,early ovarian failure
+MESH:C564510,cubitus valgus
+MESH:C564538,OL
+MESH:C564542,EDs
+MESH:C564543,ARFI
+MESH:C564546,toxic multinodular goiter
+MESH:C564553,ptosis
+MESH:C564563,genitalia abnormalities
+MESH:C564570,midface hypoplasia
+MESH:C564578,Hypocalciuria
+MESH:C564589,SMC disorders
+MESH:C564600,absorption disorders
+MESH:C564625,IID
+MESH:C564653,aging-associated diseases
+MESH:C564658,peripheral arterial occlusive disease
+MESH:C564676,multiorgan involvement
+MESH:C564716,XCI
+MESH:C564747,cobalamin deficiency
+MESH:C564765,physical inactivity
+MESH:C564766,dyshormonogenesis
+MESH:C564794,SL
+MESH:C564816,end-organ involvement
+MESH:C564818,PSS
+MESH:C564833,regulation
+MESH:C564835,enhanced renal function
+MESH:C564858,PK
+MESH:C564871,progesterone deficiency
+MESH:C564876,chorionitis
+MESH:C564883,craving
+MESH:C564908,pancreatic agenesis
+MESH:C564967,Skeletal and Muscular Disorders
+MESH:C564969,Multi-factorial diseases
+MESH:C564971,mitochondria dysfunction
+MESH:C564972,exercise intolerance
+MESH:C564983,rapid
+MESH:C565009,flooding
+MESH:C565101,HNF1A-MODY
+MESH:C565114,gastric retention
+MESH:C565121,VLF
+MESH:C565122,MTC
+MESH:C565137,Nuclear Cataracts
+MESH:C565145,CMD
+MESH:C565152,ACS
+MESH:C565153,coronary artery dissection
+MESH:C565155,corneal erosion
+MESH:C565169,C3 convertase
+MESH:C565170,C1-INH protein deficiency
+MESH:C565217,Deficiency of trace elements
+MESH:C565230,AAA
+MESH:C565277,LV chamber dilatation
+MESH:C565301,25
+MESH:C565346,TSC
+MESH:C565370,Myelodysplasia with monosomy 7
+MESH:C565376,mitochondrial defects
+MESH:C565377,social isolation
+MESH:C565390,MCM
+MESH:C565394,MS
+MESH:C565406,intellectual impairment
+MESH:C565423,renal involvement
+MESH:C565433,behavioral inhibition
+MESH:C565476,hypercatabolism
+MESH:C565484,diabeticas
+MESH:C565500,precocious adrenarche
+MESH:C565501,PBF
+MESH:C565524,IH
+MESH:C565529,epidermal growth factor receptor deficiency
+MESH:C565541,fatalities
+MESH:C565561,FA disorders
+MESH:C565569,lifelong
+MESH:C565579,multiple malformations
+MESH:C565593,Fowler syndrome
+MESH:C565618,DK
+MESH:C565627,diarrhoea syndrome
+MESH:C565631,impaired glucose regulation
+MESH:C565633,pulmonary vasculature
+MESH:C565644,external malformations
+MESH:C565682,amputation
+MESH:C565684,inflammatory and immunological disorders
+MESH:C565687,collagenosis
+MESH:C565705,NDH
+MESH:C565718,SGA-7
+MESH:C565722,tetraparesis
+MESH:C565753,BBC
+MESH:C565764,bowel disease of prematurity
+MESH:C565785,DDF
+MESH:C565790,spinocerebellar ataxia type 12
+MESH:C565805,idiopathic short stature
+MESH:C565820,PN
+MESH:C565847,circumvallate placenta
+MESH:C565864,dysphoric mood
+MESH:C565865,CPD
+MESH:C565870,ROLE OF HORMONES
+MESH:C565974,GC deficiency
+MESH:C566002,thoracic/lumbar vertebral alterations
+MESH:C566005,Asymmetric septal hypertrophy
+MESH:C566007,systemic vasculopathy
+MESH:C566010,bicornis
+MESH:C566018,Superfetation
+MESH:C566031,TG
+MESH:C566056,Inherited APCR
+MESH:C566065,Silent diseases
+MESH:C566067,forebrain defects
+MESH:C566076,DOR
+MESH:C566100,aortic stiffness
+MESH:C566112,impaired arterial stiffness
+MESH:C566121,orofacial cleft
+MESH:C566123,ICC
+MESH:C566130,congenital cervical insufficiency
+MESH:C566131,P450scc deficiency
+MESH:C566142,underlying
+MESH:C566176,car-diac diseases
+MESH:C566179,IVF
+MESH:C566196,vitamin B1 deficiency
+MESH:C566236,AA
+MESH:C566237,Short IPI
+MESH:C566255,ventricular dilatation
+MESH:C566258,MAMA
+MESH:C566367,M genitalium
+MESH:C566369,DHS
+MESH:C566384,gestational hyperthyroidism
+MESH:C566386,thyrotoxicosis
+MESH:C566403,hyper-homocysteinemia
+MESH:C566404,atopic syndrome
+MESH:C566440,developmental anomalies
+MESH:C566443,MULTI-COMPONENT DIET
+MESH:C566449,PRIME
+MESH:C566454,hormonal and metabolic disorders
+MESH:C566476,Koolen de Vries
+MESH:C566527,structural abnormalities of the uterus
+MESH:C566568,FGD 1
+MESH:C566577,IE
+MESH:C566610,HPA axis
+MESH:C566644,premature loss of primary dentition
+MESH:C566655,Steinfeld syndrome
+MESH:C566755,PT
+MESH:C566784,NRI
+MESH:C566796,DEHSI
+MESH:C566826,PFM
+MESH:C566844,Thanatophoric dysplasia type 1
+MESH:C566852,ectopic
+MESH:C566879,D&Cs
+MESH:C566881,RDS
+MESH:C566882,PS
+MESH:C566891,IIIC
+MESH:C566906,congenital anomalies of the kidney and urinary tract
+MESH:C566911,morphological malformations
+MESH:C566945,deficiency of long-chain 3-hydroxyacyl-CoA dehydrogenase
+MESH:C566985,brain atrophy
+MESH:C566998,neurofibrillary lesions
+MESH:C567019,MCS
+MESH:C567034,choreoathetosis
+MESH:C567068,34
+MESH:C567076,"17,20-lyase deficiency"
+MESH:C567101,neurodevelopmental anomalies
+MESH:C567116,low weight
+MESH:C567134,autosomal recessive deafness 1A
+MESH:C567159,HS
+MESH:C567162,UMAP
+MESH:C567192,arginine
+MESH:C567258,hypoadiponectinemia
+MESH:C567261,ND
+MESH:C567268,protracted labour
+MESH:C567291,MBs
+MESH:C567300,fair-skinned
+MESH:C567306,skeletal defects
+MESH:C567355,immune-mediated diseases
+MESH:C567357,imprinting disorders
+MESH:C567425,endocrinopathy
+MESH:C567444,X-linked CHD
+MESH:C567467,sperm abnormalities
+MESH:C567481,SPM
+MESH:C567520,Rh
+MESH:C567524,foetus tumoribus nuchae
+MESH:C567552,premature pubarche
+MESH:C567596,mineralocorticoid deficiency
+MESH:C567657,cortical/hippocampal-focus epilepsy
+MESH:C567658,asymmetrical
+MESH:C567712,difficulties in concentration
+MESH:C567730,dopamine
+MESH:C567751,Embryonic vesicle
+MESH:C567760,AR
+MESH:C567770,MACS
+MESH:C567780,camptodactyly
+MESH:C567786,PROSTAGLANDINS
+MESH:C567832,MIAR
+MESH:C567856,early developmental impairment
+MESH:C567867,Spastic quadriplegic cerebral palsy
+MESH:C567906,X-linked intellectual deficiency
+MESH:C567924,developmental
+MESH:C567932,OS
+MESH:C569627,cold symptoms
+MESH:C574275,ECD
+MESH:C576203,diabetic fetopathy
+MESH:C579867,3-Methylglutaconic Aciduria
+MESH:C579880,accumulation of
+MESH:C579922,extended spectrum beta-lactamases
+MESH:C579935,TP
+MESH:C579969,CM
+MESH:C580055,early labour
+MESH:C580065,hypoglycaemic episodes
+MESH:C580202,exclusion
+MESH:C580334,nonsyndromic hearing loss
+MESH:C580335,non-labour
+MESH:C580424,AT-R
+MESH:C580473,DNA ligase IV deficiency
+MESH:C580477,surfactant deficiency
+MESH:C580533,chondrodysplasia punctata 1
+MESH:D000006,pain abdomen
+MESH:D000007,abdominal growth
+MESH:D000008,abdominal lesion
+MESH:D000012,MTP
+MESH:D000013,congenital anomalies
+MESH:D000014,and abnormal
+MESH:D000015,multiple birth
+MESH:D000022,spontaneous abortion
+MESH:D000026,abortion
+MESH:D000030,maternal near miss
+MESH:D000033,threatened abortion
+MESH:D000037,placental abruption
+MESH:D000038,abscess
+MESH:D000052,acanthosis nigricans
+MESH:D000067011,acute malnutrition
+MESH:D000067073,Psychological abuse
+MESH:D000067251,Flares in
+MESH:D000067329,HC
+MESH:D000067390,colds
+MESH:D000067398,War
+MESH:D000067404,social disorder
+MESH:D000067562,onset
+MESH:D000067877,autism spectrum disorders
+MESH:D000068079,motor impairment
+MESH:D000068099,trauma-related
+MESH:D000068116,gender dysphoria
+MESH:D000068376,defects of the secondary palate
+MESH:D000069076,MRM
+MESH:D000069279,MEC
+MESH:D000069290,incisional hernia
+MESH:D000069337,spinal fusion
+MESH:D000069578,water
+MESH:D000069836,injury to skin
+MESH:D000070589,cavus feet
+MESH:D000070591,out
+MESH:D000070592,Toe deformities
+MESH:D000070598,anterior cruciate ligament injuries
+MESH:D000070599,Injuries to the shoulder and upper arm
+MESH:D000070617,physical injury
+MESH:D000070625,cerebral injury
+MESH:D000070636,labral tear to hips
+MESH:D000070642,traumatic brain injury
+MESH:D000070657,CRYSTAL BALL
+MESH:D000070896,CHT
+MESH:D000071056,anorectal malformation
+MESH:D000071064,SHP
+MESH:D000071069,ill health
+MESH:D000071072,febrile
+MESH:D000071074,Neonatal sepsis
+MESH:D000071075,small-fiber peripheral neuropathy
+MESH:D000071078,pulmonary vein stenosis
+MESH:D000071079,pulmonary artery anomalies
+MESH:D000071243,Zika virus infection
+MESH:D000071297,retroviral infection
+MESH:D000071698,latent autoimmune diabetes
+MESH:D000071700,cone-rod dystrophy
+MESH:D000071896,somatic symptoms
+MESH:D000072042,plate
+MESH:D000072281,adenopathy
+MESH:D000072656,mastectomy
+MESH:D000072657,ST
+MESH:D000072659,hypophysitis
+MESH:D000072661,ciliopathies
+MESH:D000072662,free
+MESH:D000072716,Cancer-Related Pain
+MESH:D000072717,lymph nodes
+MESH:D000072861,EVALUATION
+MESH:D000073296,NCDs
+MESH:D000073376,Familial aortopathies
+MESH:D000073397,impairment in work or
+MESH:D000073436,axonal rarefaction
+MESH:D000073496,Frailty
+MESH:D000073605,START
+MESH:D000073618,Influenza    Varicella Zoster Virus infection
+MESH:D000073818,HCPCS
+MESH:D000073839,trisomy 13
+MESH:D000073842,trisomy 18
+MESH:D000073932,Obsessional Compulsive
+MESH:D000074021,Bayes muscular dystrophy
+MESH:D000074042,intraventricular hemorrhage
+MESH:D000074079,undifferentiated connective tissue disease
+MESH:D000074270,meconium ileus
+MESH:D000074607,opium
+MESH:D000074609,marijuana addiction
+MESH:D000075067,atomic bomb
+MESH:D000075222,Essential hypertension
+MESH:D000075529,unilateral renal agenesis
+MESH:D000075662,Infusions
+MESH:D000075902,Clinical
+MESH:D000076042,alcohol-induced diseases
+MESH:D000076082,Health Problems
+MESH:D000076984,obstetric brachial plexus injury
+MESH:D000077195,head and neck squamous cell carcinoma
+MESH:D000077216,epithelial OC
+MESH:D000077260,sleepiness
+MESH:D000077273,PTC
+MESH:D000077277,esophageal squamous cell carcinoma
+MESH:D000077295,underactive thyroid
+MESH:D000077428,Killer
+MESH:D000077733,RD
+MESH:D000077962,impaired neurodevelopmental trajectories
+MESH:D000078064,GWG
+MESH:D000079225,Rethinking Stress
+MESH:D000079262,maternal
+MESH:D000079263,PREVENTION
+MESH:D000079426,mosquito-borne diseases
+MESH:D000079524,narcotic abuse
+MESH:D000079562,rumination
+MESH:D000079564,globus pallidus
+MESH:D000079822,EHF
+MESH:D000080039,cardiac defect of single ventricle
+MESH:D000080041,CA
+MESH:D000080146,EI
+MESH:D000080203,Hamman's syndrome
+MESH:D000080222,pancreaticobiliary or hepatology disorder
+MESH:D000080324,joint effusion
+MESH:D000080344,hypoplasia
+MESH:D000080345,XL
+MESH:D000080365,retinochoroiditis
+MESH:D000080424,inflammatory cytokines
+MESH:D000080445,COPD overlap syndrome
+MESH:D000080485,sudden unexpected death
+MESH:D000080822,IRSAD
+MESH:D000080883,Shoulder dystocia
+MESH:D000080888,-specific disorder
+MESH:D000080902,nerve injury
+MESH:D000080983,bone marrow failure
+MESH:D000081015,ototoxic drugs
+MESH:D000081029,arterial hypertension
+MESH:D000081042,MIT
+MESH:D000081084,anesthesia accidents
+MESH:D000081207,Immune or vascular abnormalities
+MESH:D000081483,squamous intraepithelial lesion
+MESH:D000082002,sexual abuse
+MESH:D000082122,internalizing problems
+MESH:D000082242,hyperplastic
+MESH:D000082602,DDH
+MESH:D000082643,cortical thinning
+MESH:D000082843,ovarian torsion
+MESH:D000082862,aortic artery and valve defects
+MESH:D000082882,bicuspid aortic valves
+MESH:D000083102,Repeated
+MESH:D000083242,-up
+MESH:D000083302,hemorrhagic stroke
+MESH:D000083682,opioid overdose
+MESH:D000084063,re-abuse
+MESH:D000084322,facial canal dehiscence
+MESH:D000085343,LV
+MESH:D000086382,COVID-19
+MESH:D000086582,loss of taste or smell
+MESH:D000086722,runny nose
+MESH:D000086982,Blood stream infection
+MESH:D000088102,HE
+MESH:D000088442,coronary artery disease;MINOCA
+MESH:D000088562,term labour
+MESH:D000089083,OAV
+MESH:D000089202,Radiographic abnormalities
+MESH:D000089965,Ab
+MESH:D000090122,vasculopathy
+MESH:D000090124,intestinal barrier failure
+MESH:D000090267,mast cell activation syndrome
+MESH:D000090362,mast cell
+MESH:D000090463,iron-deficiency anaemia
+MESH:D000090862,neuroinflammatory
+MESH:D000090882,thromboinflammation
+MESH:D000091622,cycles
+MESH:D000091642,urogenital
+MESH:D000091662,genital lesions
+MESH:D000092122,allograft dysfunction
+MESH:D000092124,multi-organ damage
+MESH:D000092164,eye blink
+MESH:D000092182,metastatic
+MESH:D000092202,HE
+MESH:D000092223,hippocampal damage
+MESH:D000092225,extrapulmonary TB
+MESH:D000092243,malformation of the outflow tract of the heart
+MESH:D000092244,systole
+MESH:D000092342,CNV
+MESH:D000092422,Fire
+MESH:D000092462,disorders of the patella
+MESH:D000092483,distal radius and proximal humerus fractures
+MESH:D000092503,Diamond-Smith
+MESH:D000092524,FL
+MESH:D000092542,mite allergy
+MESH:D000092562,rhinosinusitis
+MESH:D000092582,labour induced
+MESH:D000092702,VUE
+MESH:D000093642,didelphys
+MESH:D000093662,uterine duplication
+MESH:D000093663,Bicornis Unicollis
+MESH:D000093665,Septate uterus
+MESH:D000093742,ROLE OF EMTALA
+MESH:D000093902,etiology
+MESH:D000094024,life-long abuse
+MESH:D000094025,TOLAC
+MESH:D000094222,Chin Raiser
+MESH:D000094602,developmental defects
+MESH:D000094604,-incisor hypomineralization
+MESH:D000094628,aortic root dilatation
+MESH:D000094630,dissections of the ascending aorta
+MESH:D000094665,cervical artery dissection
+MESH:D000094683,aortic syndrome
+MESH:D000094724,cirrhotic
+MESH:D000094964,MHS
+MESH:D000095027,NHTC
+MESH:D000130,birth trauma to skeleton
+MESH:D000137,AAF
+MESH:D000138,metabolic acidosis
+MESH:D000140,lactic acidosis
+MESH:D000141,renal tubular acidosis
+MESH:D000142,respiratory acidosis
+MESH:D000151,Acinetobacter
+MESH:D000152,acne
+MESH:D000160,acoustic damage
+MESH:D000163,inherited or acquired trombophilia
+MESH:D000168,Dermatological Diseases
+MESH:D000169,papules
+MESH:D000196,Actinomyces infection
+MESH:D000208,acute
+MESH:D000210,LPD
+MESH:D000224,adrenocortical insufficiency
+MESH:D000230,prostate adenocarcinoma
+MESH:D000236,adenoma malignum
+MESH:D000267,intrauterine adhesions
+MESH:D000274,abnormal adiposity
+MESH:D000275,reactive airway disease
+MESH:D000291,adnexal masses
+MESH:D000292,pelvic inflammatory disease
+MESH:D000303,cortex
+MESH:D000306,adrenocortical cancer
+MESH:D000307,gland
+MESH:D000308,hypercorticism
+MESH:D000309,uteroplacental insufficiency
+MESH:D000310,adrenal
+MESH:D000312,congenital adrenal hyperplasia
+MESH:D000314,testicular adrenal rest tumors
+MESH:D000326,very
+MESH:D000341,non-affective psychosis
+MESH:D000361,hypogammaglobulinemia
+MESH:D000370,ageusia
+MESH:D000377,temperature
+MESH:D000379,agoraphobia
+MESH:D000380,agranulocytosis
+MESH:D000382,AWW
+MESH:D000402,obstructed labour
+MESH:D000419,albuminuria
+MESH:D000435,intoxicated
+MESH:D000437,alcohol
+MESH:D000471,alkalosis
+MESH:D000472,respiratory alkalosis
+MESH:D000505,hair loss
+MESH:D000532,MAHEC
+MESH:D000544,AD
+MESH:D000550,suppression
+MESH:D000562,amebiasis
+MESH:D000568,lactational amenorrhea
+MESH:D000592,CAA
+MESH:D000647,maternal amnesia
+MESH:D000652,intra-amniotic infection
+MESH:D000690,ALS
+MESH:D000694,perianal
+MESH:D000699,analgesia
+MESH:D000707,anaphylactic shock
+MESH:D000708,anaplasia
+MESH:D000712,anaplasmosis
+MESH:D000740,anemia
+MESH:D000741,hypoplastic
+MESH:D000742,congenital dyserythropoietic anemia
+MESH:D000743,Anaemia during
+MESH:D000744,DBA
+MESH:D000746,chronic non-spherocytic hemolytic anemia
+MESH:D000747,hypochromic anemia
+MESH:D000749,megaloblastic anaemia
+MESH:D000751,neonatal anemia
+MESH:D000755,sickle-cell anaemia
+MESH:D000756,sideroblastic anemia
+MESH:D000757,anencephaly
+MESH:D000782,aneuploidy
+MESH:D000783,aneurysm
+MESH:D000784,aortic dissection
+MESH:D000787,vasospastic angina
+MESH:D000789,unstable gait
+MESH:D000795,Fabry disease
+MESH:D000798,angiomatosis
+MESH:D000799,Angioedema
+MESH:D000848,agenesis of molar tooth roots
+MESH:D000849,TSNGs
+MESH:D000853,anophthalmia
+MESH:D000855,anorexia
+MESH:D000856,anorexia nervosa
+MESH:D000857,OB
+MESH:D000858,anovulation
+MESH:D000860,hypoxia
+MESH:D000987,antisocial behavior
+MESH:D001002,anuria
+MESH:D001004,ADA
+MESH:D001005,anal
+MESH:D001006,Imperforate anus
+MESH:D001007,anxiety
+MESH:D001008,anxiety disorders
+MESH:D001010,separation anxiety disorder
+MESH:D001014,Aortic aneurysm
+MESH:D001015,aortic arch
+MESH:D001017,coarctation of aorta
+MESH:D001018,angiopathy
+MESH:D001022,valve incompetence
+MESH:D001024,aortic valve stenosis
+MESH:D001037,GBD
+MESH:D001039,verbal
+MESH:D001041,fluent reading
+MESH:D001049,apnoea
+MESH:D001063,appendix
+MESH:D001064,appendicitis
+MESH:D001068,eating disorder
+MESH:D001072,speech and language disorders
+MESH:D001100,inflammation of the fetal membranes
+MESH:D001102,Arbovirus Infections
+MESH:D001134,armed conflict
+MESH:D001139,Chiari malformation
+MESH:D001145,arrhythmia
+MESH:D001146,respiratory sinus arrhythmia
+MESH:D001157,vaso-occlusive crisis
+MESH:D001161,arteriosclerosis
+MESH:D001164,uterine arteriovenous fistula
+MESH:D001165,AVM
+MESH:D001167,umbilical arteritis
+MESH:D001168,Arthritis
+MESH:D001169,ADJUVANTS-CLONIDINE
+MESH:D001170,septic
+MESH:D001171,Still birth
+MESH:D001172,rheumatoid arthritis
+MESH:D001176,Arthrogryposis
+MESH:D001196,Ascaris lumbricoides Infection
+MESH:D001201,ascites
+MESH:D001206,vitamin C
+MESH:D001237,intrauterine asphyxia
+MESH:D001238,Asphyxia neonatorum
+MESH:D001247,asthenia
+MESH:D001249,Asthma
+MESH:D001251,astigmatism
+MESH:D001254,grade II
+MESH:D001259,dyssynergia
+MESH:D001260,short Q-T syndrome
+MESH:D001261,sudden collapse during labour
+MESH:D001265,ACSM
+MESH:D001281,atrial fibrillation
+MESH:D001282,atrial fibrillation/flutter
+MESH:D001284,wastage
+MESH:D001289,ADHD
+MESH:D001308,inattention
+MESH:D001321,autism
+MESH:D001327,autoimmune conditions
+MESH:D001342,CAN
+MESH:D001404,babesiosis
+MESH:D001416,backache
+MESH:D001424,bacterial
+MESH:D001437,bacteriuria
+MESH:D001442,Bacteroides spp
+MESH:D001447,coli
+MESH:D001469,barotrauma
+MESH:D001471,Barrett's esophagus
+MESH:D001477,Bartter's syndrome
+MESH:D001480,basal ganglia and white matter lesions
+MESH:D001497,battered
+MESH:D001506,Beckwith-Wiedemann syndrome
+MESH:D001523,mental illness
+MESH:D001528,BD
+MESH:D001649,hyperplasia of bile ducts
+MESH:D001651,Extrahepatic Bile Duct
+MESH:D001655,bile reflux
+MESH:D001656,biliary atresia
+MESH:D001658,biliary obstruction
+MESH:D001660,biliary tract
+MESH:D001714,bipolar disorder
+MESH:D001720,birth injury
+MESH:D001724,LBW
+MESH:D001733,mosquito bites
+MESH:D001734,human
+MESH:D001745,bladder tear
+MESH:D001748,obstruction of bowel or bladder
+MESH:D001749,bladder cancer
+MESH:D001750,neurogenerative ailments
+MESH:D001752,Crisis
+MESH:D001764,blepharospasm
+MESH:D001765,bacterial overgrowth
+MESH:D001766,blindness
+MESH:D001768,"urticarial, vesicular or bullous lesions"
+MESH:D001778,coagulation
+MESH:D001791,platelet aggregation
+MESH:D001816,BS
+MESH:D001835,body
+MESH:D001836,weight change
+MESH:D001847,bone loss
+MESH:D001848,Developmental diseases
+MESH:D001851,metabolic bone disease of prematurity
+MESH:D001855,BM
+MESH:D001862,bone resorption
+MESH:D001883,borderline personality disorder
+MESH:D001919,bradycardia
+MESH:D001924,VI
+MESH:D001925,brain damage
+MESH:D001926,dead
+MESH:D001927,encephalopathy
+MESH:D001928,metabolic and neurological diseases
+MESH:D001929,brain edema
+MESH:D001930,brain injury
+MESH:D001932,brain tumors
+MESH:D001935,branchial cyst
+MESH:D001941,diseases of the breast
+MESH:D001943,breast cancer
+MESH:D001946,breech
+MESH:D001986,bronchospasms
+MESH:D001987,bronchiectasis
+MESH:D001988,Bronchiolitis
+MESH:D001991,bronchitis
+MESH:D001996,Bronchopneumonia
+MESH:D001997,bronchopulmonary dysplasia
+MESH:D001998,intra-abdominal extralobar pulmonary sequestration
+MESH:D002006,brucellosis
+MESH:D002032,bulimia
+MESH:D002037,left bundle branch block
+MESH:D002051,BL
+MESH:D002055,burnout
+MESH:D002056,burn
+MESH:D002062,Frozen shoulder
+MESH:D002114,renal pathology
+MESH:D002128,Calcium
+MESH:D002145,callosal hypoplasia
+MESH:D002169,Campylobacters
+MESH:D002177,candidiasis
+MESH:D002180,oral thrush
+MESH:D002181,yeast infection
+MESH:D002189,Cannabis dependence
+MESH:D002239,disorder of carbohydrate metabolism
+MESH:D002249,CO
+MESH:D002277,epitheliomas
+MESH:D002278,carcinoma in situ
+MESH:D002280,Cell Injury
+MESH:D002282,alveolar hypoplasia
+MESH:D002288,mucinous carcinoma
+MESH:D002289,non-small cell lung cancer
+MESH:D002291,papillary carcinomas
+MESH:D002292,-cell
+MESH:D002294,squamous cell carcinoma
+MESH:D002303,blood volume and cardiac output
+MESH:D002305,Cardiac tamponade
+MESH:D002311,dilation
+MESH:D002312,hypertrophic
+MESH:D002313,restricted
+MESH:D002318,neurodevelopmental and cardiovascular disorders
+MESH:D002340,atherosclerotic carotid lesions
+MESH:D002341,arterial thrombosis
+MESH:D002357,cartilage loss
+MESH:D002386,cataracts
+MESH:D002388,humanitarian catastrophe
+MESH:D002418,BAEC
+MESH:D002446,celiac disease
+MESH:D002471,tumorigenic
+MESH:D002472,NITI
+MESH:D002481,cellulitis
+MESH:D002493,birth complications
+MESH:D002494,infective complications
+MESH:D002524,cerebellar ataxia
+MESH:D002526,cerebellar shrinkage
+MESH:D002528,tumour of the cerebellum
+MESH:D002532,cerebral vascular impairment
+MESH:D002534,hypoxic
+MESH:D002537,atherosclerotic stroke
+MESH:D002538,intracranial malformations
+MESH:D002539,cerebral phenotype
+MESH:D002543,haemorrhagic parenchymal infarction
+MESH:D002544,ischemic strokes
+MESH:D002545,ischemic
+MESH:D002546,transient ischemic attack
+MESH:D002547,cerebral palsy
+MESH:D002549,cerebral gray and white matter abnormalities
+MESH:D002551,ventricles
+MESH:D002559,CVF
+MESH:D002561,Cerebrovascular diseases
+MESH:D002575,cervical dilation
+MESH:D002577,cervix
+MESH:D002578,CIN
+MESH:D002581,cervical incompetence
+MESH:D002583,cervical cancer
+MESH:D002607,Charcot-Marie-Tooth disease
+MESH:D002609,CHS
+MESH:D002637,chest pain
+MESH:D002644,varicella
+MESH:D002653,CBCL
+MESH:D002658,developmental disabilities
+MESH:D002659,Pervasive Developmental Disorder not otherwise
+MESH:D002690,Chlamydia trachomatis
+MESH:D002754,choanal obstruction
+MESH:D002761,cholangitis
+MESH:D002764,cholecystitis
+MESH:D002769,cholelithiasis
+MESH:D002771,cholera toxin
+MESH:D002779,cholestasis
+MESH:D002780,intrahepatic cholestasis
+MESH:D002796,choline deficiency
+MESH:D002819,paroxysmal
+MESH:D002820,invasive mole
+MESH:D002821,Chorioamnionitis
+MESH:D002822,choriocarcinoma
+MESH:D002825,chorioretinal lesions
+MESH:D002828,ectopic thyroid tissue
+MESH:D002833,choroidal coloboma
+MESH:D002836,factor IX deficiency
+MESH:D002869,chromosomal abnormalities
+MESH:D002872,deletion syndrome
+MESH:D002873,fragile brain
+MESH:D002908,chronic illness
+MESH:D002916,chylothorax
+MESH:D002921,uterine scars
+MESH:D002925,disorders of ciliary function
+MESH:D002971,cleft lip
+MESH:D002972,CP
+MESH:D003015,C. difficile infection
+MESH:D003025,talipes equinovarus
+MESH:D003027,MCL
+MESH:D003057,GBS
+MESH:D003072,functional impairment
+MESH:D003085,abdominal cramping
+MESH:D003092,colitis
+MESH:D003093,ulcerative colitis
+MESH:D003095,collagen disease
+MESH:D003103,chorioretinal coloboma
+MESH:D003108,colonization
+MESH:D003110,colon adenocarcinoma
+MESH:D003111,colorectal polyps
+MESH:D003117,achromatopsia
+MESH:D003123,Lynch Syndrome
+MESH:D003128,coma
+MESH:D003130,Shelling
+MESH:D003139,coryza
+MESH:D003141,infectious diseases
+MESH:D003147,multiple disabilities
+MESH:D003161,compartment syndrome
+MESH:D003218,condyloma acuminata
+MESH:D003221,confusion
+MESH:D003231,conjunctivitis
+MESH:D003233,allergic conjunctivitis
+MESH:D003234,purulent lochia
+MESH:D003240,connective tissue diseases
+MESH:D003244,impaired consciousness
+MESH:D003248,constipation
+MESH:D003251,stenosis
+MESH:D003286,multiple joint contractures
+MESH:D003288,bruising
+MESH:D003291,functional
+MESH:D003294,febrile seizures
+MESH:D003316,corneal abrasions
+MESH:D003317,stromal karyorrhexis
+MESH:D003318,corneal opacity
+MESH:D003323,coronary
+MESH:D003324,coronary artery heart disease
+MESH:D003327,coronary heart disease
+MESH:D003329,coronary vasospasm
+MESH:D003330,coronary vessel disease
+MESH:D003333,CVS
+MESH:D003371,chronic cough
+MESH:D003389,Cranial ultrasound abnormalities
+MESH:D003397,craniopharyngioma
+MESH:D003398,brachycephaly
+MESH:D003409,Iodine Deficiency Disorders
+MESH:D003410,crying
+MESH:D003424,CD
+MESH:D003428,nosocomial infection
+MESH:D003456,undescended testicle
+MESH:D003457,cryptosporidiosis
+MESH:D003480,hypercortisolism
+MESH:D003490,cyanosis
+MESH:D003537,cystadenoma musinosum
+MESH:D003550,cystic fibrosis
+MESH:D003554,cystinosis
+MESH:D003556,cystitis
+MESH:D003560,porencephalic cysts
+MESH:D003586,CMV
+MESH:D003616,DWM
+MESH:D003635,Cornelia de Lange syndrome
+MESH:D003638,deafness
+MESH:D003643,deaths
+MESH:D003645,sudden intrauterine unexplained death
+MESH:D003665,decompression sickness
+MESH:D003668,pressure
+MESH:D003680,dysphagia
+MESH:D003681,dehydration
+MESH:D003693,delirium
+MESH:D003699,hepatitis D
+MESH:D003704,dementia
+MESH:D003711,demyelinating disorders
+MESH:D003715,dengue fever
+MESH:D003731,cavity
+MESH:D003744,Enamel hypoplasia
+MESH:D003763,leakage
+MESH:D003773,Plaque
+MESH:D003807,SE
+MESH:D003865,Major depression
+MESH:D003866,depressive
+MESH:D003872,dermatitis
+MESH:D003875,eruption of
+MESH:D003876,atopic eczema
+MESH:D003877,contact dermatitis
+MESH:D003914,dextrocardia
+MESH:D003919,diabetes insipidus
+MESH:D003920,Diabetes mellitus
+MESH:D003922,insulin-dependent diabetes
+MESH:D003924,type 2 diabetes
+MESH:D003925,vascular complications
+MESH:D003926,diabetic coma
+MESH:D003928,diabetic nephropathy
+MESH:D003929,diabetic neuropathy
+MESH:D003930,diabetic retinopathy
+MESH:D003967,diarrhoea
+MESH:D004062,third or fourth degree tear
+MESH:D004065,anomalies of the kidney and digestive system
+MESH:D004066,digestive disorders
+MESH:D004108,vascular ectasia
+MESH:D004165,diphtheria
+MESH:D004194,Diseases
+MESH:D004195,GLM
+MESH:D004200,twin
+MESH:D004204,dislocation of the joint
+MESH:D004211,disseminated intravascular coagulation
+MESH:D004213,dissociation
+MESH:D004240,uterine diverticulum
+MESH:D004244,dizziness
+MESH:D004266,DNA Damage
+MESH:D004310,DORV
+MESH:D004314,Down syndrome
+MESH:D004332,drownings
+MESH:D004342,allergy
+MESH:D004370,retraction
+MESH:D004374,patent ductus arteriosus
+MESH:D004377,dumping syndrome
+MESH:D004380,Duodenal Obstruction
+MESH:D004381,duodenal ulcers
+MESH:D004392,dwarfism
+MESH:D004393,growth hormone deficiency
+MESH:D004401,cerebral scan abnormality
+MESH:D004403,diarrheal disease
+MESH:D004407,dysgerminomas
+MESH:D004408,cerebral alterations
+MESH:D004409,TD
+MESH:D004410,RECOMMENDED READING
+MESH:D004412,dysmenorrhea
+MESH:D004413,dysostosis
+MESH:D004414,dyspareunia
+MESH:D004415,Dyspepsia
+MESH:D004416,benign and dysplastic nevi
+MESH:D004417,breathlessness
+MESH:D004418,paroxysmal nocturnal dyspnea
+MESH:D004420,dystocia
+MESH:D004421,dystonic features
+MESH:D004427,ear pinna
+MESH:D004437,Ebstein's anomaly
+MESH:D004438,skin ecchymosis
+MESH:D004443,peritoneal hydatidosis
+MESH:D004444,hepatic or splenic hydatidosis
+MESH:D004461,eclampsia
+MESH:D004476,scalp swelling
+MESH:D004480,limb reduction
+MESH:D004483,ectropion
+MESH:D004485,eczema
+MESH:D004487,edema
+MESH:D004535,Ehlers-Danlos
+MESH:D004541,Eisenmenger syndrome
+MESH:D004613,Ellis van Creveld syndrome
+MESH:D004614,emaciation
+MESH:D004617,embolization
+MESH:D004618,Air leak
+MESH:D004619,pulmonary or amniotic fluid embolism
+MESH:D004620,HF
+MESH:D004630,emergency during labour
+MESH:D004646,emphysema
+MESH:D004660,neonatal encephalitis
+MESH:D004673,Vaccine hesitancy
+MESH:D004674,lethargic
+MESH:D004675,EAPD
+MESH:D004677,encephalocele
+MESH:D004678,encephalomalacia
+MESH:D004681,EAE
+MESH:D004694,endocardial cushion defect
+MESH:D004695,endocardial fibroelastosis
+MESH:D004696,infective endocarditis
+MESH:D004697,Bacterial endocarditis
+MESH:D004700,Endocrine disease
+MESH:D004714,endometrial atypical hyperplasia
+MESH:D004715,endometriosis
+MESH:D004716,endometritis
+MESH:D004749,Entamoeba infection
+MESH:D004751,enteric dysfunction
+MESH:D004756,CRE infections
+MESH:D004760,necrotising enterocolitis
+MESH:D004761,antibiotic resistant infections
+MESH:D004769,enterovirus (
+MESH:D004774,entropion
+MESH:D004802,eosinophilia
+MESH:D004806,cellular dysfunction
+MESH:D004814,epidermal acanthosis
+MESH:D004819,EV
+MESH:D004823,epididymitis
+MESH:D004827,Epilepsy
+MESH:D004828,NEWER LOCAL ANAESTHETICS
+MESH:D004829,convulsive disorder
+MESH:D004830,major
+MESH:D004832,Minor Impairments
+MESH:D004833,temporal lobe epilepsy
+MESH:D004834,post-traumatic
+MESH:D004844,epistaxis
+MESH:D004890,erythema
+MESH:D004899,erythroblastosis
+MESH:D004915,erythroleukemia
+MESH:D004927,E coli infection
+MESH:D004933,esophageal atresia
+MESH:D004935,esophageal diseases
+MESH:D004937,Tracheo-esophageal fistula
+MESH:D004938,esophageal cancer
+MESH:D004941,esophageal disorders
+MESH:D004948,esotropia
+MESH:D005058,MNC
+MESH:D005067,Euthyroid
+MESH:D005076,rashes
+MESH:D005099,exotropia
+MESH:D005117,complications of prematurity
+MESH:D005119,contrast agent allergy
+MESH:D005124,ocular anomalies
+MESH:D005128,visual field defects
+MESH:D005131,eye injuries
+MESH:D005134,microphthalmic eyes
+MESH:D005146,ventricular asymmetry
+MESH:D005153,facial deformities
+MESH:D005155,facial nerve palsy
+MESH:D005157,facial pain
+MESH:D005158,facial nerve paralysis
+MESH:D005166,5-HT deficiency
+MESH:D005171,TF
+MESH:D005177,factor XIII deficiency
+MESH:D005183,Failure to thrive
+MESH:D005184,eustachian tube dysfunction
+MESH:D005198,tubular dysfunction
+MESH:D005199,Fanconi anemia
+MESH:D005218,hepatic fat accumulation
+MESH:D005221,fatigue
+MESH:D005222,mental and physical fatigue
+MESH:D005234,fatty liver disease
+MESH:D005235,non-alcoholic steatohepatitis
+MESH:D005242,fecal incontinence
+MESH:D005266,FL
+MESH:D005271,aseptic necrosis of the femoral head
+MESH:D005311,fetal hypoxia
+MESH:D005313,fetal death
+MESH:D005315,Fetal abnormality
+MESH:D005316,Fetal distress
+MESH:D005317,intrauterine growth retardation
+MESH:D005320,fetal macrosomia
+MESH:D005322,rupture of membranes
+MESH:D005327,fetal resorption
+MESH:D005330,twin to twin transfusion syndrome
+MESH:D005331,fetomaternal hemorrhage
+MESH:D005334,fever
+MESH:D005348,hypoplasia of the mammary gland
+MESH:D005350,fibroma
+MESH:D005352,fibromuscular sclerosis
+MESH:D005355,fibrosis
+MESH:D005356,fibromyalgia
+MESH:D005359,MAS
+MESH:D005368,filariasis
+MESH:D005383,finger
+MESH:D005402,fistula
+MESH:D005413,flexibility
+MESH:D005414,faecal and flatus incontinence
+MESH:D005483,facial flushing
+MESH:D005490,FGD
+MESH:D005494,folic acid deficiency
+MESH:D005497,follicular dysfunction
+MESH:D005499,Pruritic folliculitis
+MESH:D005512,respiratory & food allergies
+MESH:D005517,food-borne illnesses
+MESH:D005530,FL
+MESH:D005534,disease of the foot
+MESH:D005543,Injuries to the elbow and forearm
+MESH:D005547,DIF
+MESH:D005596,HCL
+MESH:D005597,inflammatory compounds
+MESH:D005598,Spontaneous labour
+MESH:D005600,fragile X syndrome
+MESH:D005621,Friedreich's ataxia
+MESH:D005633,intolerance
+MESH:D005642,endothelial disorders
+MESH:D005645,fucosidosis
+MESH:D005660,funneling
+MESH:D005671,DN
+MESH:D005693,galactosemia
+MESH:D005705,gallbladder disease
+MESH:D005706,gall
+MESH:D005734,gangrene
+MESH:D005756,gastritis
+MESH:D005757,atrophic gastritis
+MESH:D005759,gastroenteritis
+MESH:D005764,gastro-oesophageal reflux
+MESH:D005767,gastrointestinal
+MESH:D005770,chronic inflammation of the gastrointestinal tract
+MESH:D005776,GD
+MESH:D005831,female genital mutilation
+MESH:D005832,male reproductive disorders
+MESH:D005833,gynecological malignancies
+MESH:D005862,SUS
+MESH:D005871,Castleman's disease
+MESH:D005873,giardiasis
+MESH:D005878,Arias-Stella
+MESH:D005879,TS
+MESH:D005882,periodontal and gingival disease
+MESH:D005884,gingival bleeding
+MESH:D005885,gingival hyperplasia
+MESH:D005888,OOPE
+MESH:D005889,gingival recession
+MESH:D005891,gingivitis
+MESH:D005892,Saint Vincent
+MESH:D005901,glaucoma
+MESH:D005909,glioblastoma
+MESH:D005910,brainstem glioma
+MESH:D005911,gliosis
+MESH:D005921,glomerulosclerosis
+MESH:D005922,IgA nephropathy
+MESH:D005923,focal segmental glomerulosclerosis
+MESH:D005929,erythema migrans
+MESH:D005935,MRCA tumors
+MESH:D005955,glucose-6-phosphate dehydrogenase deficiency
+MESH:D006008,glycogen
+MESH:D006009,AMD
+MESH:D006010,glycogen storage disease Type III
+MESH:D006011,DSM-IV
+MESH:D006013,Hear Her
+MESH:D006029,glycosuria
+MESH:D006030,and Renal
+MESH:D006042,goiter
+MESH:D006043,endemic goitre
+MESH:D006044,autonomous nodular goiter
+MESH:D006053,Goldenhar syndrome
+MESH:D006058,AGM
+MESH:D006059,gonadal dysgenesis
+MESH:D006069,gonococcal infection
+MESH:D006073,gout
+MESH:D006086,graft-versus-host disease
+MESH:D006099,granuloma
+MESH:D006104,pseudotumor
+MESH:D006105,XL-chronic granulomatous disease
+MESH:D006111,Graves disease
+MESH:D006130,stature
+MESH:D006175,synechiae
+MESH:D006177,gynecomastia
+MESH:D006192,Haemophilus influenza infection
+MESH:D006201,of hair
+MESH:D006209,halitosis
+MESH:D006212,hallucination
+MESH:D006215,Hallux valgus
+MESH:D006223,CS
+MESH:D006228,congenital deformities
+MESH:D006230,hand
+MESH:D006255,hay fever
+MESH:D006258,malpositioned fetal head
+MESH:D006259,craniocerebral malformations
+MESH:D006261,headache
+MESH:D006311,visual and hearing impairments
+MESH:D006312,bilateral deafness
+MESH:D006314,conductive hearing loss
+MESH:D006315,"impairments in behaviour, motor function and hearing"
+MESH:D006316,HFO
+MESH:D006319,sensorineural and conductive hearing loss
+MESH:D006323,arrest of labour
+MESH:D006327,Motor block
+MESH:D006330,congenital heart disease
+MESH:D006331,Cardiac disease
+MESH:D006332,cardiomegaly
+MESH:D006333,right heart failure
+MESH:D006337,diastolic notch
+MESH:D006338,cardiac alterations
+MESH:D006341,cardiac rupture
+MESH:D006343,cardiac ventricular septal defects
+MESH:D006344,atrial septal defect
+MESH:D006345,ventricular septal defect
+MESH:D006349,valve defects
+MESH:D006356,heartburn
+MESH:D006359,prostrate globe-amaranth
+MESH:D006362,Mu-
+MESH:D006373,Soil-transmitted helminthiasis
+MESH:D006391,hemangioma
+MESH:D006399,hematocolpos
+MESH:D006402,blood
+MESH:D006406,hematoma
+MESH:D006408,subdural hemorrhage
+MESH:D006417,hematuria
+MESH:D006423,temporal hemianopia
+MESH:D006425,systemic lymphadenopathy
+MESH:D006429,hemiplegia
+MESH:D006432,HH
+MESH:D006445,HB
+MESH:D006450,SC
+MESH:D006453,hemoglobinopathies
+MESH:D006457,PNH
+MESH:D006461,hemolysis
+MESH:D006463,Pregnancy-associated hemolytic uremic syndrome
+MESH:D006465,hemoperitoneum
+MESH:D006467,hemophilia A
+MESH:D006469,hemoptysis
+MESH:D006470,haemorrhage
+MESH:D006471,gastrointestinal hemorrhages
+MESH:D006473,postpartum haemorrhage
+MESH:D006474,post-partum haemorrhage
+MESH:D006475,Newborn
+MESH:D006478,AAP
+MESH:D006479,DRC
+MESH:D006480,hemorrhagic fever
+MESH:D006482,viral hemorrhagic fevers
+MESH:D006484,hemorrhoids
+MESH:D006486,hemosiderosis
+MESH:D006491,hemothorax
+MESH:D006501,hepatic encephalopathy
+MESH:D006502,venous obstruction
+MESH:D006509,hepatitis B or C
+MESH:D006519,Chronic alcoholism
+MESH:D006521,chronic hepatic and renal disease
+MESH:D006525,chronic viral hepatitis
+MESH:D006526,PT
+MESH:D006527,WD
+MESH:D006528,LCC
+MESH:D006529,glomerular and tubular enlargement
+MESH:D006547,hernia
+MESH:D006548,Left Diaphragmatic Hernia
+MESH:D006551,genital hiatus
+MESH:D006552,inguinal hernia
+MESH:D006553,abnormality of bone
+MESH:D006554,omphalocele
+MESH:D006558,genital herpes infection
+MESH:D006559,pemphigoid gestationis
+MESH:D006561,Herpes Simplex Virus infection
+MESH:D006562,herpes zoster
+MESH:D006566,B. microti infection
+MESH:D006617,hip dislocation
+MESH:D006618,congenital dysplasia
+MESH:D006620,fragility hip fractures
+MESH:D006627,Hirschsprung disease
+MESH:D006628,hirsutism
+MESH:D006679,seroconversion
+MESH:D006689,CHL
+MESH:D006725,hookworm infection
+MESH:D006732,Horner syndrome
+MESH:D006810,fractured humerus
+MESH:D006816,HD
+MESH:D006819,hyaline membrane disease
+MESH:D006828,hydatidiform mole
+MESH:D006831,Polyhydramnios
+MESH:D006832,hydranencephaly
+MESH:D006848,hydrocele
+MESH:D006849,ventriculomegaly
+MESH:D006869,hydronephrosis
+MESH:D006871,buphthalmos
+MESH:D006876,FHT
+MESH:D006929,hyperaldosteronism
+MESH:D006930,allodynia
+MESH:D006932,hyperbilirubinemia
+MESH:D006934,hypercalcemia
+MESH:D006935,hypercapnia
+MESH:D006937,hypercholesterolemia
+MESH:D006938,hypercholesterolemic
+MESH:D006939,hyperemesis
+MESH:D006940,venous congestion
+MESH:D006943,hyperglycemia
+MESH:D006944,hyperglycemic
+MESH:D006946,hyperinsulinemia
+MESH:D006947,hyperkalemia
+MESH:D006948,Hyperactivity
+MESH:D006949,hyperlipidemia
+MESH:D006952,BSCI
+MESH:D006953,NFHS-4
+MESH:D006955,hypernatremia
+MESH:D006956,hyperopia
+MESH:D006961,hyperparathyroidism
+MESH:D006962,secondary hyperparathyroidism
+MESH:D006963,uterine over distension
+MESH:D006965,hyperplasia
+MESH:D006966,hyperprolactinemia
+MESH:D006967,reaction
+MESH:D006968,neurodevelopmental delay
+MESH:D006969,DNAse I hypersensitivity
+MESH:D006970,daytime dysfunction
+MESH:D006971,hypersplenism
+MESH:D006972,hypertelorism
+MESH:D006973,Hypertension
+MESH:D006976,Pulmonary Hypertension
+MESH:D006977,hypertensive or renal disorders
+MESH:D006978,renovascular hypertensive
+MESH:D006980,hyperthyroidism
+MESH:D006981,hyperthyroxinemia
+MESH:D006984,hypertrophy
+MESH:D006985,hyperventilation
+MESH:D006986,Hypervitaminosis D
+MESH:D006987,numbness and
+MESH:D006996,hypocalcemia
+MESH:D007003,hypoglycemia
+MESH:D007006,hypogonadotrophic hypogonadism
+MESH:D007008,hypokalemia
+MESH:D007010,hyponatremia
+MESH:D007011,hypoparathyroid
+MESH:D007014,hypophosphatasia
+MESH:D007015,phosphaturia
+MESH:D007018,hypopituitarism
+MESH:D007019,hypoproteinemia
+MESH:D007020,Factor II deficient
+MESH:D007021,hypospadias
+MESH:D007022,hypotension
+MESH:D007024,postural hypotension
+MESH:D007027,HPA axis dysfunction
+MESH:D007029,HPA
+MESH:D007035,hypothermia
+MESH:D007037,hypothyroidism
+MESH:D007039,AH
+MESH:D007040,hypoventilation
+MESH:D007049,iatrogenic hypothyroidism
+MESH:D007077,ileal atresia
+MESH:D007078,ileum perforation
+MESH:D007153,deficient
+MESH:D007154,immune dysfunction
+MESH:D007161,MCMC
+MESH:D007169,impetigo
+MESH:D007172,ED
+MESH:D007174,impulsive in
+MESH:D007177,Inappropriate
+MESH:D007184,IP
+MESH:D007222,nitrogen
+MESH:D007232,maternal or neonatal complications
+MESH:D007235,infant illness
+MESH:D007238,placental infarcts
+MESH:D007239,helminth infection
+MESH:D007244,mononucleosis-
+MESH:D007246,subfertility
+MESH:D007247,female infertility
+MESH:D007248,male infertility
+MESH:D007249,inflammatory
+MESH:D007251,influenza
+MESH:D007280,-originated diseases
+MESH:D007319,initiation
+MESH:D007333,insulin resistance
+MESH:D007340,beta-cell dysfunction
+MESH:D007383,claudication
+MESH:D007409,small-bowel obstruction
+MESH:D007410,intestinal helminth infection
+MESH:D007411,intestinal parasitic infections
+MESH:D007415,intestinal obstruction
+MESH:D007416,intestinal perforation
+MESH:D007418,visceral adiposity
+MESH:D007431,intraoperative complication
+MESH:D007443,intussusception
+MESH:D007446,inversion
+MESH:D007499,chorioretinal and iris coloboma
+MESH:D007511,ischemia
+MESH:D007516,congenital absence of islets of Langerhans
+MESH:D007562,NYC
+MESH:D007565,jaundice
+MESH:D007567,neonatal jaundice
+MESH:D007569,jaw/oral malformations
+MESH:D007580,jejunum and ileum
+MESH:D007589,HIE
+MESH:D007592,psoratic arthropathy
+MESH:D007594,loose stools
+MESH:D007619,PCD Protein C deficiency
+MESH:D007627,congenital keloids
+MESH:D007634,keratitis
+MESH:D007640,Keratoconus
+MESH:D007647,kernicterus
+MESH:D007662,ketonuria
+MESH:D007669,kidney stones
+MESH:D007673,Cortical necrosis
+MESH:D007674,Renal disease
+MESH:D007676,end stage disease
+MESH:D007680,kidney tumors
+MESH:D007683,nephron loss
+MESH:D007690,polycystic kidney disease
+MESH:D007706,transport
+MESH:D007713,XXY
+MESH:D007715,Klippel-Trenaunay-Weber syndrome
+MESH:D007718,Injuries to the knee and lower leg
+MESH:D007732,kwashiorkor
+MESH:D007733,RF
+MESH:D007738,Hyperkyphosis
+MESH:D007744,obstetric complications
+MESH:D007752,Preterm labor
+MESH:D007757,CLIR
+MESH:D007759,disfunction of the inner ear
+MESH:D007762,labyrinth
+MESH:D007766,epiphora
+MESH:D007775,lactational amenorrhoea
+MESH:D007787,products of conception
+MESH:D007794,lameness
+MESH:D007805,speech delay
+MESH:D007806,language problems
+MESH:D007822,laryngeal cancer
+MESH:D007826,laryngospasm
+MESH:D007827,obstructive) laryngitis
+MESH:D007835,Lassa fever
+MESH:D007855,lead poisoning
+MESH:D007859,learning difficulties
+MESH:D007870,length of labour
+MESH:D007873,Perthes' disease
+MESH:D007888,LS
+MESH:D007889,fibroid uterus
+MESH:D007896,leishmaniasis
+MESH:D007898,visceral leishmaniasis
+MESH:D007906,lens subluxation
+MESH:D007918,Hansen disease
+MESH:D007922,leptospirosis
+MESH:D007926,LTCC
+MESH:D007938,leukemias
+MESH:D007945,ALYMPH
+MESH:D007946,mast cell-deficient
+MESH:D007948,M5
+MESH:D007960,mPLs
+MESH:D007964,leukocytosis
+MESH:D007965,Krabbe disease
+MESH:D007969,periventricular leucomalacia
+MESH:D007970,leukopenia
+MESH:D007973,leukorrhea
+MESH:D007984,Leydig cell hypertrophy
+MESH:D008047,Lip
+MESH:D008060,congenital lipodystrophy
+MESH:D008065,ETs
+MESH:D008067,fatty tissue
+MESH:D008069,Symmetrical
+MESH:D008088,Listeriosis
+MESH:D008103,liver cirrhosis
+MESH:D008104,alcoholic cirrhosis
+MESH:D008105,autoimmune destruction
+MESH:D008107,delivery complications
+MESH:D008108,alcoholic liver disease
+MESH:D008113,ALS
+MESH:D008133,prolonged labour
+MESH:D008141,lordosis
+MESH:D008151,PR
+MESH:D008171,lung disease
+MESH:D008173,obstructive pulmonary abnormalities
+MESH:D008175,lung cancer
+MESH:D008180,systemic lupus erythematosus
+MESH:D008181,lupus nephritis
+MESH:D008193,Lyme disease
+MESH:D008199,lymphadenitis
+MESH:D008202,lymphangioma circumscriptum
+MESH:D008204,lymphangiosarcoma
+MESH:D008206,lymphadenopathy
+MESH:D008207,lymph node metastasis
+MESH:D008209,Congenital
+MESH:D008218,lymphocytosis
+MESH:D008223,lymphoma
+MESH:D008224,HCD
+MESH:D008228,lymphosarcoma
+MESH:D008231,lymphopenia
+MESH:D008232,BPH/5
+MESH:D008268,age-related macular degeneration
+MESH:D008275,Magnesium deficiency
+MESH:D008286,malabsorption syndromes
+MESH:D008288,malaria
+MESH:D008305,GA
+MESH:D008310,TGCS
+MESH:D008311,ICC
+MESH:D008313,Class III
+MESH:D008338,mandibular dysplasia
+MESH:D008380,Marek and Poxvirus disease
+MESH:D008382,Marfan syndrome
+MESH:D008413,mastitis
+MESH:D008415,mastocytosis
+MESH:D008457,measles
+MESH:D008471,meconium aspiration syndrome
+MESH:D008476,tracheal occlusion
+MESH:D008477,mediastinal masses
+MESH:D008478,spontaneous pneumomediastinum
+MESH:D008480,mediastinal uterus
+MESH:D008527,medulloblastoma
+MESH:D008545,melanomas
+MESH:D008546,B16 melanoma
+MESH:D008548,melasma
+MESH:D008551,melena
+MESH:D008554,Burkholderia pseudomallei Infection
+MESH:D008569,impairment of spatial learning and memory
+MESH:D008579,meningiomas
+MESH:D008580,meningitis
+MESH:D008582,bacterial from aseptic meningitis
+MESH:D008583,Hib
+MESH:D008584,Listeria monocytogenes infection
+MESH:D008586,Penicillin Allergy
+MESH:D008587,viral meningitis
+MESH:D008588,rudimentary horn
+MESH:D008589,meningococcal infection
+MESH:D008590,meningoencephalitis
+MESH:D008591,meningomyelocele
+MESH:D008594,menopausal symptom
+MESH:D008595,menorrhagia
+MESH:D008599,menses
+MESH:D008607,retarded
+MESH:D008639,mesenteric defect
+MESH:D008641,vascular thrombo-occlusive disease
+MESH:D008659,metabolic
+MESH:D008661,inborn errors
+MESH:D008679,metaplasia
+MESH:D008708,Methemoglobinemia
+MESH:D008796,bleeding or spotting
+MESH:D008831,Microcephaly
+MESH:D008844,micrognathia
+MESH:D008850,microphthalmia
+MESH:D008881,migraine
+MESH:D008944,regurgitation
+MESH:D008945,Ortolani click
+MESH:D008946,mitral stenosis
+MESH:D008976,molluscum contagiosum
+MESH:D009041,air leak syndrome
+MESH:D009056,jaw and mouth defects
+MESH:D009057,dental
+MESH:D009059,nil by mouth
+MESH:D009062,oral cavity cancer
+MESH:D009069,disability pension
+MESH:D009072,moyamoya disease
+MESH:D009080,KD
+MESH:D009081,I-cell disease
+MESH:D009084,type IIIA or III-B
+MESH:D009100,multiple micronutrient deficiencies
+MESH:D009101,multiple myeloma
+MESH:D009102,organ dysfunction
+MESH:D009103,multiple sclerosis
+MESH:D009104,MoM
+MESH:D009105,IBD
+MESH:D009107,mumps
+MESH:D009120,muscle cramps
+MESH:D009122,extensor hypertonia
+MESH:D009123,muscular hypotonia
+MESH:D009127,rigidity
+MESH:D009128,spastics
+MESH:D009133,uterine muscle
+MESH:D009134,spinal muscular atrophy
+MESH:D009135,reduced muscle mass
+MESH:D009136,muscle dystrophy
+MESH:D009139,musculoskeletal malformations
+MESH:D009140,orthopedic deformations
+MESH:D009155,IRIS
+MESH:D009157,MG-
+MESH:D009175,mycoplasma infection
+MESH:D009181,bacterial and fungal sepsis
+MESH:D009187,myelitis
+MESH:D009188,transverse lie
+MESH:D009190,myelodysplastic syndrome
+MESH:D009196,myeloproliferative disorder
+MESH:D009202,Heart Cardiomyopathy
+MESH:D009203,Violence against
+MESH:D009205,myocarditis
+MESH:D009207,AP
+MESH:D009214,Submucosal myomas
+MESH:D009216,myopia
+MESH:D009220,proliferative
+MESH:D009223,DM
+MESH:D009224,Thomsen-Friedenreich antigen
+MESH:D009230,myxedema
+MESH:D009293,drug misuse
+MESH:D009298,nasal polyps
+MESH:D009325,nausea
+MESH:D009336,necrotic
+MESH:D009357,neonatal abstinence syndrome
+MESH:D009358,neonatal or congenital infections
+MESH:D009360,circulation
+MESH:D009361,invasive
+MESH:D009362,invasive cancer
+MESH:D009364,LRFS
+MESH:D009369,benign gynaecological disorders
+MESH:D009370,histological abnormalities
+MESH:D009371,CISs
+MESH:D009373,testicular germ cell tumours
+MESH:D009375,epithelial tumours
+MESH:D009378,cramped-synchronized
+MESH:D009379,myoblastomas
+MESH:D009381,Radiation-induced brain necrosis
+MESH:D009382,villitis of unknown
+MESH:D009383,of blood vessels
+MESH:D009386,hereditary disorders
+MESH:D009389,angiogenesis abnormalities
+MESH:D009393,nephritis
+MESH:D009395,tubulointerstitial nephritis
+MESH:D009396,Wilm's tumour
+MESH:D009397,nephrocalcinosis
+MESH:D009400,nephrosclerosis
+MESH:D009402,CHANGE
+MESH:D009404,nephrotic
+MESH:D009408,Compression
+MESH:D009410,lattice-like degeneration
+MESH:D009421,central nervous system defects
+MESH:D009422,intellectual handicap
+MESH:D009436,neural tube birth defects
+MESH:D009437,perineal trauma
+MESH:D009447,neuroblastomas
+MESH:D009449,effortful control
+MESH:D009456,Neurofibromatosis type 1
+MESH:D009461,neurological deficits
+MESH:D009463,neuromas
+MESH:D009464,UCA
+MESH:D009468,neuromuscular disorders
+MESH:D009471,neuromyelitis optica spectrum disorders
+MESH:D009477,hereditary sensory and autonomic neuropathy type V
+MESH:D009497,neurotic
+MESH:D009503,neutropenia
+MESH:D009506,congenital nevus
+MESH:D009508,Melanocytic Nevi
+MESH:D009634,Noonan
+MESH:D009668,nasal trauma
+MESH:D009748,nutrition deficits
+MESH:D009750,"endocrine, nutritional and metabolic diseases"
+MESH:D009755,night blindness
+MESH:D009759,internal rotation
+MESH:D009765,obesity
+MESH:D009767,morbid obesity
+MESH:D009771,obsessive-compulsive disorder
+MESH:D009784,occupational injuries and diseases
+MESH:D009798,SUSARs
+MESH:D009800,low
+MESH:D009837,oligodendroglioma
+MESH:D009839,oligomenorrhea
+MESH:D009845,low platelet count
+MESH:D009846,oliguria
+MESH:D009869,oophoritis
+MESH:D009894,opportunistic disease
+MESH:D009896,glaucomatous optic atrophy
+MESH:D009901,optic disc
+MESH:D009902,retrobulbar neuritis
+MESH:D009916,orbital diseases
+MESH:D009920,autoimmune orchitis
+MESH:D009956,psittacosis
+MESH:D009999,abnormal ossification
+MESH:D010003,osteoarthritis
+MESH:D010004,PHO
+MESH:D010007,lateral meniscal extrusion
+MESH:D010009,SJS
+MESH:D010013,brittle fingernails
+MESH:D010017,osteoid defective
+MESH:D010018,osteomalacia
+MESH:D010020,avascular villi
+MESH:D010022,osteopetrosis
+MESH:D010024,Osteoporosis Metabolic syndrome
+MESH:D010031,ear nose and throat infections
+MESH:D010033,ROM
+MESH:D010034,chronic otitis with middle ear effusion
+MESH:D010048,ovarian cysts
+MESH:D010049,Autoimmune ovarian disease
+MESH:D010051,ovarian tumour
+MESH:D010146,pain
+MESH:D010149,OT
+MESH:D010167,pallor
+MESH:D010182,pancreatic diseases
+MESH:D010188,cervical insufficiency
+MESH:D010190,pancreatic tumors
+MESH:D010192,pseudocysts
+MESH:D010195,pancreatitis
+MESH:D010198,pancytopenia
+MESH:D010211,papilledema
+MESH:D010212,HPV infection
+MESH:D010236,chromaffin
+MESH:D010243,paralysis
+MESH:D010245,periodic paralysis
+MESH:D010259,paranoid psychoses
+MESH:D010262,SD
+MESH:D010264,spastic paraplegia
+MESH:D010265,paraproteinemia
+MESH:D010267,eN/A
+MESH:D010272,Parasitic infection
+MESH:D010279,parathyroid disorder
+MESH:D010282,parathyroid adenoma
+MESH:D010283,JHM
+MESH:D010284,Paratyphoid fever
+MESH:D010291,paresis
+MESH:D010292,paresthesia
+MESH:D010300,PD
+MESH:D010302,Parkinsonism
+MESH:D010309,parotid swelling
+MESH:D010310,paratubal cyst
+MESH:D010319,milk fever
+MESH:D010335,xp
+MESH:D010386,pelvis
+MESH:D010391,bullous pemphigoid
+MESH:D010409,injury to the penis
+MESH:D010411,Plasticity Impairment
+MESH:D010437,peptic ulcer disease
+MESH:D010468,discrimination
+MESH:D010483,periapical infections
+MESH:D010485,apical periodontitis
+MESH:D010490,pericardial effusion
+MESH:D010493,pericarditis
+MESH:D010505,period
+MESH:D010510,periodontal disease
+MESH:D010514,periodontal pockets
+MESH:D010518,periodontal infection
+MESH:D010520,aggressive periodontitis
+MESH:D010523,"trauma to central or peripheral nervous system, scalp or skeleton"
+MESH:D010532,peritoneal disease
+MESH:D010534,SA
+MESH:D010538,peritonitis
+MESH:D010547,fetal circulation syndrome
+MESH:D010554,physical aggression
+MESH:D010591,Phantom
+MESH:D010610,oro-pharyngeal cancer
+MESH:D010612,pharyngitis
+MESH:D010623,AAC
+MESH:D010661,HPA
+MESH:D010673,pheochromocytoma
+MESH:D010689,umbilical cord phlebitis
+MESH:D010698,school absence
+MESH:D010760,calcium and phosphorus deficiency
+MESH:D010842,Pica
+MESH:D010855,NSS
+MESH:D010859,pigmentation
+MESH:D010864,pilonidal sinus
+MESH:D010871,pineal hypofunction
+MESH:D010900,swelling of the pituitary
+MESH:D010911,pituitary tumours
+MESH:D010921,placenta accreta
+MESH:D010922,placenta expulsion
+MESH:D010923,placenta praevia
+MESH:D010927,placental insufficiency
+MESH:D010930,atheromatous plagues
+MESH:D010939,uterotonic plants
+MESH:D010985,IMPRESS
+MESH:D010996,pleural effusion
+MESH:D011004,kelly
+MESH:D011006,pneumatosis intestinalis
+MESH:D011007,pneumocephalus
+MESH:D011008,pneumococcal disease
+MESH:D011009,pneumoconiosis
+MESH:D011014,pneumonia
+MESH:D011015,acid pulmonary aspiration
+MESH:D011017,antiphosphate lipid syndrome
+MESH:D011018,pneumococcal pneumonia
+MESH:D011019,Health Disparities
+MESH:D011020,PCP
+MESH:D011023,staphylococcal
+MESH:D011027,pneumoperitoneum
+MESH:D011030,Spontaneous pneumothorax
+MESH:D011041,poisoning
+MESH:D011051,polio
+MESH:D011085,polycystic ovarian syndrome
+MESH:D011086,polycythemia
+MESH:D011087,PV bleeding
+MESH:D011115,polyneuropathy
+MESH:D011123,polyploidy
+MESH:D011125,APC
+MESH:D011127,Polyps
+MESH:D011128,cauda equina syndrome
+MESH:D011141,polyuria
+MESH:D011164,porphyria
+MESH:D011183,postoperative complications
+MESH:D011191,calcium and potassium deficiencies
+MESH:D011218,Prader-Willi
+MESH:D011225,pre-eclampsia
+MESH:D011230,carcinogenic
+MESH:D011236,prediabetes
+MESH:D011248,pregnancy complications
+MESH:D011249,cardiovascular-related pregnancy complications
+MESH:D011251,abnormalities during labour
+MESH:D011252,pregnancy tumor
+MESH:D011254,pregnancy disorders
+MESH:D011269,abdominal pregnancy
+MESH:D011271,ectopic pregnancies
+MESH:D011273,Prolongation of pregnancy
+MESH:D011274,tubal ectopic pregnancy
+MESH:D011297,PAE
+MESH:D011350,allergic proctocolitis
+MESH:D011391,prolapse
+MESH:D011471,skin and prostate cancer
+MESH:D011472,prostate carcinogenesis
+MESH:D011475,MCSP
+MESH:D011488,protein deficiency
+MESH:D011502,marasmus
+MESH:D011504,lose
+MESH:D011507,proteinuria
+MESH:D011528,protozoan parasites
+MESH:D011536,PP
+MESH:D011537,itching of the face
+MESH:D011547,PHP
+MESH:D011553,pseudomyxoma
+MESH:D011559,idiopathic intracranial hypertension
+MESH:D011565,psoriasis
+MESH:D011595,EXCITABILITY
+MESH:D011596,and psychomotor
+MESH:D011602,psychosomatic disorders
+MESH:D011618,psychosis
+MESH:D011628,puberty
+MESH:D011629,precocious puberty
+MESH:D011644,puerperal
+MESH:D011645,puerperal depression
+MESH:D011654,pulmonary edema
+MESH:D011655,pulmonary embolism
+MESH:D011656,pulmonary emphysema
+MESH:D011658,pulmonary fibrosis
+MESH:D011660,cor pulmonale
+MESH:D011665,pulmonary insufficiency
+MESH:D011666,pulmonary stenosis
+MESH:D011668,pulmonary occlusion
+MESH:D011681,sphincter rupture
+MESH:D011693,purpura variolosa
+MESH:D011695,rheumatoid
+MESH:D011697,thrombotic thrombocytopenic purpura
+MESH:D011702,pyelitis
+MESH:D011704,pyelonephritis
+MESH:D011707,pyloric stenosis
+MESH:D011776,pyuria
+MESH:D011778,Q fever
+MESH:D011782,quadriplegia
+MESH:D011818,rabies
+MESH:D011832,radiation injuries
+MESH:D011843,radiculitis
+MESH:D011855,PR
+MESH:D011928,Raynaud's phenomenon
+MESH:D012001,phonophobia
+MESH:D012002,rectal perforation
+MESH:D012004,rectum
+MESH:D012006,rectovaginal fistula
+MESH:D012008,recurrent
+MESH:D012021,abnormal or absent
+MESH:D012030,refractive errors
+MESH:D012061,tick-borne relapsing fever
+MESH:D012078,artery
+MESH:D012080,hypo-mineralized bones
+MESH:D012090,repetitive movements
+MESH:D012120,impaired respiration
+MESH:D012127,neonatal respiratory distress syndrome
+MESH:D012128,emotional distress
+MESH:D012130,airway hyper-responsiveness
+MESH:D012131,respiratory morbidities
+MESH:D012133,respiratory muscle fatigue
+MESH:D012135,back rubbing
+MESH:D012140,respiratory disease
+MESH:D012141,respiratory infections
+MESH:D012142,diminished respiratory function
+MESH:D012148,restless legs syndrome
+MESH:D012162,RPE degeneration
+MESH:D012163,retinal detachment
+MESH:D012164,retinal degenerative changes
+MESH:D012166,retinal haemorrhage
+MESH:D012167,tears
+MESH:D012170,vein thrombosis
+MESH:D012173,retinal hypoperfusion
+MESH:D012174,Retinitis Pigmentosa
+MESH:D012175,retinoblastoma
+MESH:D012178,retinopathy of prematurity
+MESH:D012183,synaptic impairment
+MESH:D012186,Retroperitoneal
+MESH:D012202,Reye-like syndrome
+MESH:D012206,rhabdomyolysis
+MESH:D012213,"rheumatologic, inflammatory"
+MESH:D012214,rheumatic heart disease
+MESH:D012216,Rheumatic Disease
+MESH:D012218,rheumatoid nodules
+MESH:D012220,rhinitis
+MESH:D012223,Vasomotor rhinitis
+MESH:D012253,rib fractures
+MESH:D012279,rickets
+MESH:D012298,Rigor of
+MESH:D012303,Pelvic ring
+MESH:D012327,RINs
+MESH:D012373,Rocky Mountain spotted fever
+MESH:D012400,rotavirus
+MESH:D012409,rubella
+MESH:D012410,congenital rubella
+MESH:D012415,broad great toes
+MESH:D012421,rupture of
+MESH:D012422,spontaneous rupture of membranes
+MESH:D012466,Salivary Gland Disease
+MESH:D012478,Salmonella poisoning
+MESH:D012480,NTS infections
+MESH:D012488,salpingitis
+MESH:D012507,sarcoidosis
+MESH:D012509,uterine sarcoma
+MESH:D012512,ES
+MESH:D012516,osteosarcoma
+MESH:D012552,schistosomiasis
+MESH:D012559,schizophrenia
+MESH:D012562,disorganization
+MESH:D012587,total anomalous pulmonary venous return
+MESH:D012592,scleredema
+MESH:D012595,system Systemic sclerosis
+MESH:D012598,sclerosis
+MESH:D012600,congenital scoliosis
+MESH:D012607,scotoma
+MESH:D012640,seizure
+MESH:D012652,difficulties in behavioral self-regulation
+MESH:D012678,sensory deficits
+MESH:D012700,serositis
+MESH:D012713,serum sickness
+MESH:D012729,sex chromosomal anomalies
+MESH:D012734,DSDs
+MESH:D012735,sexual dysfunction
+MESH:D012749,sexually transmitted infection
+MESH:D012757,oCSH deficiency
+MESH:D012769,circulatory diseases
+MESH:D012770,cardiogenic shock
+MESH:D012771,Haemorrhagic shock
+MESH:D012772,endotoxin
+MESH:D012778,bowel problems
+MESH:D012783,shoulder dislocation
+MESH:D012804,nodes
+MESH:D012805,sickle cell disease or trait
+MESH:D012816,traumatic symptoms
+MESH:D012817,gastrointestinal tract symptom
+MESH:D012818,respiratory problems
+MESH:D012852,sinusitis
+MESH:D012857,situs inversus
+MESH:D012859,Sjogren's syndrome
+MESH:D012868,skin alterations
+MESH:D012871,skin diseases
+MESH:D012872,vesicular mole
+MESH:D012878,skin cancer
+MESH:D012887,skull fracture
+MESH:D012891,sleep disordered breathing
+MESH:D012892,Inadequate placentation
+MESH:D012893,natural disasters
+MESH:D012897,slow labour
+MESH:D012899,smallpox
+MESH:D012909,snake bite
+MESH:D012912,Sneezing
+MESH:D012913,snoring
+MESH:D012983,soft tissue disorders
+MESH:D013001,somatic complains
+MESH:D013009,walking
+MESH:D013035,epileptic spasms
+MESH:D013036,WACS
+MESH:D013064,speech disorders
+MESH:D013086,umbilical cord torsion
+MESH:D013117,umbilical cord compression
+MESH:D013118,cord traction
+MESH:D013119,spinal cord injuries
+MESH:D013122,spinal lesion
+MESH:D013124,spinal damage
+MESH:D013145,Lyme disease spirochetes
+MESH:D013158,splenic enlargement
+MESH:D013160,spleen
+MESH:D013161,ruptured splenic artery aneurysm
+MESH:D013163,hepato-splenomegaly
+MESH:D013167,AS
+MESH:D013180,muscle strains
+MESH:D013182,tropical sprue
+MESH:D013203,MRSA
+MESH:D013217,starvation
+MESH:D013224,asthmatic
+MESH:D013226,febrile status epilepticus
+MESH:D013272,RYGB
+MESH:D013274,gastric cancer
+MESH:D013276,gastric ulcer
+MESH:D013281,aphthous ulcers
+MESH:D013285,squints
+MESH:D013290,streptococcal sepsis
+MESH:D013313,post-traumatic stress disorder
+MESH:D013330,strauma ovarii
+MESH:D013341,Sturge-Weber-
+MESH:D013342,stuttering
+MESH:D013345,subarachnoid haemorrhage
+MESH:D013352,subcutaneous emphysema
+MESH:D013353,subdural hygroma
+MESH:D013375,social withdrawal problems
+MESH:D013398,SID
+MESH:D013478,SC
+MESH:D013479,vena cava
+MESH:D013492,suppurative
+MESH:D013494,SLF
+MESH:D013529,dehiscence
+MESH:D013530,postoperative wound infections
+MESH:D013540,enzootic
+MESH:D013543,sweat
+MESH:D013568,clinical abnormalities
+MESH:D013575,syncope
+MESH:D013576,syndactyly
+MESH:D013577,holoprosencephalic syndrome
+MESH:D013580,synostosis
+MESH:D013581,synovial hyperperfusion
+MESH:D013584,synovial sarcoma
+MESH:D013585,synovial hypertrophy
+MESH:D013587,syphilis
+MESH:D013590,congenital syphilis
+MESH:D013610,tachycardia
+MESH:D013613,junctional tachycardia
+MESH:D013614,paroxysmal tachycardia
+MESH:D013615,SA
+MESH:D013616,sinus tachycardia
+MESH:D013617,atrial tachycardia
+MESH:D013651,BSSL
+MESH:D013661,Tay-Sachs disease
+MESH:D013683,hereditary hemorrhagic telangiectasia
+MESH:D013684,skin and mucosa telangiectasia
+MESH:D013705,temporomandibular disorder
+MESH:D013716,tennis
+MESH:D013717,tenosynovitis
+MESH:D013724,lung immaturity
+MESH:D013733,testicular toxicant
+MESH:D013734,AR
+MESH:D013736,testis
+MESH:D013746,tetanus
+MESH:D013771,tetralogy of Fallot
+MESH:D013786,thalamic volume loss
+MESH:D013789,thalassemia
+MESH:D013832,thiamine deficiency
+MESH:D013851,Underweight
+MESH:D013896,thoracic aortic disease
+MESH:D013898,chest indrawing
+MESH:D013899,thoracic tumour
+MESH:D013915,GT
+MESH:D013920,essential thrombocythemia
+MESH:D013921,thrombocytopenia
+MESH:D013922,thrombocytosis
+MESH:D013923,thromboembolism
+MESH:D013924,thrombophlebitis
+MESH:D013927,thrombosis
+MESH:D013953,thymus defect
+MESH:D013958,thyroid crisis
+MESH:D013959,thyroid disease
+MESH:D013964,Thyroid Cancer
+MESH:D013966,thyroid
+MESH:D013967,thyroid autoimmunity
+MESH:D013968,de Quervain's thyroiditis
+MESH:D013978,BSID-III
+MESH:D013985,tick
+MESH:D013991,costal abnormalities
+MESH:D014006,splenius capitis
+MESH:D014012,Noise
+MESH:D014029,tobacco
+MESH:D014060,dry tongue
+MESH:D014071,dental abnormalities
+MESH:D014075,tooth discoloration
+MESH:D014076,tooth extractions
+MESH:D014077,dental erosion
+MESH:D014079,tooth eruption
+MESH:D014082,tooth fracture
+MESH:D014085,Migration
+MESH:D014086,mobility problems
+MESH:D014091,resorption
+MESH:D014098,toothache
+MESH:D014115,toxemia
+MESH:D014123,toxoplasmosis
+MESH:D014125,congenital toxoplasmosis
+MESH:D014133,tracheal defect
+MESH:D014138,tracheoesophageal fistula
+MESH:D014141,blinding trachoma
+MESH:D014178,translocation
+MESH:D014188,transposition of great vessels
+MESH:D014202,tremor
+MESH:D014245,trichomonas
+MESH:D014262,tricuspid valve regurgitation
+MESH:D014264,tricuspid valve dysfunction
+MESH:D014277,epileptiform activity
+MESH:D014313,trismus
+MESH:D014314,trisomy
+MESH:D014328,trophoblast dysfunction
+MESH:D014339,truncus arteriosus persistens
+MESH:D014353,African trypanosomiasis
+MESH:D014355,Chagas disease
+MESH:D014376,Tuberculosis
+MESH:D014390,TB
+MESH:D014397,phthisis
+MESH:D014402,cerebral abnormalities
+MESH:D014424,Turner
+MESH:D014428,Conjoined twins
+MESH:D014435,typhoid fever
+MESH:D014456,ulcerated
+MESH:D014474,Loss of consciousness
+MESH:D014496,chorionic and umbilical vasculitis
+MESH:D014511,uremia
+MESH:D014515,ureteric stones
+MESH:D014516,ureter abnormality
+MESH:D014522,urethral disease
+MESH:D014523,injury to the bladder or urethra
+MESH:D014525,urethral stenosis
+MESH:D014526,urethritis
+MESH:D014545,abnormalities or stones of the urinary tract
+MESH:D014548,urinary system agenesis
+MESH:D014549,incontinence
+MESH:D014550,Stress Urinary Incontinence
+MESH:D014552,urinary tract infection
+MESH:D014555,urine
+MESH:D014564,urogenital infections
+MESH:D014565,genitourinary cancer
+MESH:D014570,urinary tract abnormalities
+MESH:D014581,urticaria
+MESH:D014582,Urticaria pigmentosa
+MESH:D014591,uterine dysfunction or
+MESH:D014592,haemorrhage from uterine artery
+MESH:D014593,Uterine atony
+MESH:D014594,uterus
+MESH:D014595,Uterine perforation
+MESH:D014596,uterine prolapse
+MESH:D014597,uterine rupture
+MESH:D014605,uveitis
+MESH:D014607,VKH
+MESH:D014623,vaginal diseases
+MESH:D014625,vaginal carcinomas
+MESH:D014627,vaginal tear
+MESH:D014646,Varicocele
+MESH:D014647,urinary stasis
+MESH:D014648,oesophageal varices
+MESH:D014652,Endothelial dysfunction
+MESH:D014657,vasculitis
+MESH:D014689,venous insufficiency
+MESH:D014693,VF
+MESH:D014694,urinary outflow obstruction
+MESH:D014717,vertigo
+MESH:D014718,vesicoureteral reflux
+MESH:D014719,vesicovaginal fistula
+MESH:D014766,viremia
+MESH:D014770,androgen
+MESH:D014777,viral infection
+MESH:D014786,vision impairment
+MESH:D014802,vitamin deficiency
+MESH:D014806,vitamin B12 deficiency
+MESH:D014808,vitamin D deficiency
+MESH:D014811,D-E
+MESH:D014813,vitamin K-deficient
+MESH:D014820,vitiligo
+MESH:D014832,Developmental disturbances
+MESH:D014839,vomiting
+MESH:D014842,Von Willebrand disease
+MESH:D014846,vulvar cancer
+MESH:D014848,vulvovaginal tears
+MESH:D014849,upper limb anomalies
+MESH:D014860,verruca
+MESH:D014869,water intoxication
+MESH:D014883,electrolyte
+MESH:D014884,adrenal hemorrhage
+MESH:D014890,WG
+MESH:D014897,proximal
+MESH:D014898,Herlyn-Werner-Wunderlich Syndrome
+MESH:D014899,Wernicke's encephalopathy
+MESH:D014901,West Nile virus infection
+MESH:D014911,whiplash
+MESH:D014917,pertussis
+MESH:D014927,Wolff-Parkinson-White syndrome
+MESH:D014946,Wound infection
+MESH:D014947,trauma
+MESH:D014954,"Injuries to the wrist, hand, and fingers"
+MESH:D014983,XP
+MESH:D014985,xerophthalmia
+MESH:D014987,xerostomia
+MESH:D015004,yellow fever
+MESH:D015140,arteriosclerotic lesions
+MESH:D015154,dysmotility
+MESH:D015160,hydrops fetalis
+MESH:D015161,multi
+MESH:D015163,microbial infections
+MESH:D015173,supratentorial parenchymal injury
+MESH:D015174,EDB
+MESH:D015175,Prolactinoma
+MESH:D015179,GBS colonization
+MESH:D015208,Smoking
+MESH:D015212,inflammatory bowel disease
+MESH:D015223,Ach deficiency
+MESH:D015228,hypertriglyceridemia
+MESH:D015231,bacterial STIs
+MESH:D015270,MAP infected
+MESH:D015319,"Fructose-1,6-bisphosphatase deficiency"
+MESH:D015324,PC
+MESH:D015325,SORD
+MESH:D015352,dry needling
+MESH:D015354,diminished social competence
+MESH:D015362,FIC
+MESH:D015417,motor and sensory impairment
+MESH:D015419,V
+MESH:D015427,ischaemia-reperfusion type injury
+MESH:D015428,Ischemic-reperfusion injury
+MESH:D015430,gain
+MESH:D015431,weight loss
+MESH:D015432,membranoproliferative glomerulonephritis
+MESH:D015433,membranes
+MESH:D015434,panniculitis
+MESH:D015441,neural impairment
+MESH:D015448,B cell lymphopenia
+MESH:D015451,chronic lymphocytic leukemia
+MESH:D015456,mixed lineage leukemia
+MESH:D015458,T-cell leukemia
+MESH:D015459,adult T-cell leukemia/lymphoma
+MESH:D015464,chronic myeloid leukemia
+MESH:D015467,NLR
+MESH:D015470,acute myelogenous leukemia
+MESH:D015473,APL
+MESH:D015490,HIV infection
+MESH:D015493,tropical diseases
+MESH:D015499,Renal tubular injury
+MESH:D015508,airway blockage
+MESH:D015518,Rett syndrome
+MESH:D015521,maxillary and ethmoid sinusitis
+MESH:D015524,Sphenoid
+MESH:D015535,psoriatic arthritis
+MESH:D015576,hyperostosis
+MESH:D015593,drusen
+MESH:D015614,histiocytosis
+MESH:D015619,SYSTEM
+MESH:D015658,HIV/AIDS
+MESH:D015673,chronic fatigue
+MESH:D015674,mammary tumors
+MESH:D015701,near-
+MESH:D015746,abdominal pain
+MESH:D015775,MARCH
+MESH:D015792,Bronchpulmonary dysplasia
+MESH:D015794,TCD
+MESH:D015799,gyrational abnormalities
+MESH:D015817,ocular malformations
+MESH:D015821,ocular lesions
+MESH:D015831,cartilaginous and osseous defects
+MESH:D015835,motility problems
+MESH:D015837,vestibular disturbance
+MESH:D015858,anisometropia
+MESH:D015875,BPD
+MESH:D015878,mydriasis
+MESH:D016055,retention cysts of the
+MESH:D016063,Blood Loss
+MESH:D016080,arachnoidal cyst
+MESH:D016098,GSS
+MESH:D016104,oligohydramnios
+MESH:D016110,"swelling of the feet, hands, or face"
+MESH:D016111,SLS
+MESH:D016114,placental sulfatase deficiency
+MESH:D016135,spina bifida
+MESH:D016136,dermal anomaly
+MESH:D016142,HPEC
+MESH:D016263,HIV/AIDS
+MESH:D016269,DM
+MESH:D016301,alveolar bone destruction
+MESH:D016388,tooth loss
+MESH:D016399,Type 2 ILCs
+MESH:D016403,histiocytic intervillositis
+MESH:D016464,lysosomal disorder
+MESH:D016470,bacteremia
+MESH:D016471,uterine hyperstimulation
+MESH:D016472,spinal abnormalities
+MESH:D016481,H. pylori
+MESH:D016483,AIDS-related illness
+MESH:D016491,peripheral vascular dysfunction
+MESH:D016510,angiogenesis
+MESH:D016511,severe combined immunodeficient
+MESH:D016512,Injuries to the ankle and foot
+MESH:D016534,increase in cardiac output
+MESH:D016535,hyperreactivity
+MESH:D016537,generalized gangliosidosis type I
+MESH:D016543,central nervous system tumors
+MESH:D016553,immune thrombocytopenia
+MESH:D016569,long blepharophimosis
+MESH:D016584,panic disorder
+MESH:D016585,bacterial vaginosis
+MESH:D016602,needle-stick injuries
+MESH:D016603,TRYPTOPHAN
+MESH:D016606,thyroid nodules
+MESH:D016609,second
+MESH:D016638,critical disease
+MESH:D016640,multiple gestation
+MESH:D016643,Cow and calf diseases
+MESH:D016649,premature ovarian failure
+MESH:D016706,Adult-onset Still's Disease
+MESH:D016715,Proteus-
+MESH:D016720,P. jiroveci infection
+MESH:D016726,lung inflammatory
+MESH:D016731,Parvovirus B19
+MESH:D016736,phospholipid antibodies
+MESH:D016750,Baby
+MESH:D016751,Hepatitis E virus infection    Malaria
+MESH:D016757,sudden cardiac death
+MESH:D016769,thrombotic embolism
+MESH:D016773,impairments in attention orienting
+MESH:D016778,Plasmodium falciparum malaria
+MESH:D016779,cerebral malaria
+MESH:D016780,Plasmodium vivax infections
+MESH:D016857,hypocapnia
+MESH:D016864,LI
+MESH:D016869,ureaplasma ureaticulum
+MESH:D016873,ehrlichiosis
+MESH:D016883,diabetic ketoacidosis
+MESH:D016884,polyendocrinopathy
+MESH:D016888,mesenteric angiodysplasia
+MESH:D016889,endometrial carcinoma
+MESH:D016891,Autosomal Dominant Polycystic Kidney Disease
+MESH:D016893,carotid plaques
+MESH:D016905,MRGN
+MESH:D016920,bacterial meningitis
+MESH:D017001,demineralization
+MESH:D017034,frontal epilepsy
+MESH:D017042,Maternal phenylketonuria
+MESH:D017074,common variable immunodeficiency
+MESH:D017085,alpha-thalassemia
+MESH:D017086,beta-thalassemia
+MESH:D017092,CEP
+MESH:D017093,liver disorders
+MESH:D017096,transmission of
+MESH:D017098,IgA deficiency
+MESH:D017114,fulminant hepatitis
+MESH:D017116,lower
+MESH:D017180,ventricular tachycardia
+MESH:D017189,hook worm
+MESH:D017202,ischemic heart disease
+MESH:D017204,Happy
+MESH:D017240,X-linked cardiac and skeletal mitochondrial myopathy
+MESH:D017254,infiltration
+MESH:D017282,BiB
+MESH:D017285,polymyositis
+MESH:D017359,HELLP
+MESH:D017379,left ventricular hypertrophy
+MESH:D017380,RVH
+MESH:D017436,Kallmann Syndrome
+MESH:D017441,aseptic necrobiosis
+MESH:D017443,eczematous skin
+MESH:D017486,acneiform eruption
+MESH:D017488,hyperkeratosis
+MESH:D017490,hemolytic disease of the fetus and
+MESH:D017497,hidradenitis suppurativa
+MESH:D017499,punctate
+MESH:D017511,Pyoderma Gangrenosum
+MESH:D017541,FP
+MESH:D017542,ruptured choroidal artery aneurysm
+MESH:D017544,abdominal aortic aneurysm
+MESH:D017562,cholecystectomy
+MESH:D017563,interstitial lung diseases
+MESH:D017566,microvascular disease
+MESH:D017573,epithelial hyperplasia
+MESH:D017577,externalizing behaviors
+MESH:D017588,hyperandrogenism
+MESH:D017622,CAL loss
+MESH:D017674,hypophosphatemia
+MESH:D017675,crest
+MESH:D017681,eosinophil
+MESH:D017682,abnormalities of the myocardium
+MESH:D017689,polydactyly
+MESH:D017695,tissue injury
+MESH:D017699,pelvic pain
+MESH:D017714,community-acquired infections
+MESH:D017719,swelling of feet or face
+MESH:D017759,NURTW
+MESH:D017760,malposition
+MESH:D017789,nasal pyogenic granuloma
+MESH:D017880,limb deformity
+MESH:D017887,NCLD
+MESH:D018058,membrane perforation
+MESH:D018088,drug-resistant tuberculosis
+MESH:D018126,odontogenic infections
+MESH:D018149,glucose intolerance
+MESH:D018190,lymphatic vessel malformation
+MESH:D018191,nuchal cystic hygroma
+MESH:D018192,LAM
+MESH:D018196,adenosquamous carcinoma
+MESH:D018197,hepatoblastoma
+MESH:D018205,adiposity
+MESH:D018207,renal angiomyolipoma
+MESH:D018213,cerebral tissue loss
+MESH:D018233,embryonal rhabdomyosarcoma
+MESH:D018235,Smooth Muscle
+MESH:D018236,embryonic developmental abnormalities
+MESH:D018237,germinomas
+MESH:D018238,gonadoblastomas
+MESH:D018239,seminoma of the testis
+MESH:D018240,YS
+MESH:D018243,teratocarcinoma
+MESH:D018245,placental tumor
+MESH:D018246,adrenal adenomas
+MESH:D018248,Hepatocellular Adenoma
+MESH:D018253,villous maturation defect
+MESH:D018255,adenomatosis
+MESH:D018262,clear-cell adenocarcinoma
+MESH:D018263,metastatic follicular carcinoma
+MESH:D018265,follicular variant of papillary thyroid carcinomas
+MESH:D018268,adrenocortical carcinoma
+MESH:D018269,uterine endometrioid adenocarcinomas
+MESH:D018270,invasive ductal carcinoma of the breast
+MESH:D018278,Neuroendocrine carcinoma
+MESH:D018281,CHOLANGIOCARCINOMA
+MESH:D018287,large-
+MESH:D018288,small
+MESH:D018295,cancer of blood cells
+MESH:D018297,cystic masses
+MESH:D018302,haematopoietic and neuroepithelial tumours
+MESH:D018307,basal cell or squamous epithelial cell skin cancers
+MESH:D018309,gonadal tissue damage
+MESH:D018311,pregnancy luteoma
+MESH:D018325,hemangioblastoma
+MESH:D018329,BL
+MESH:D018344,HM:13.5
+MESH:D018352,coronavirus
+MESH:D018357,RSV infection
+MESH:D018358,"vascular, or neuroendocrine dysfunction"
+MESH:D018366,hypersensitivity vasculitis
+MESH:D018376,cardiovascular defects
+MESH:D018382,deficiency of thyroid hormones
+MESH:D018410,bacterial) pneumonia
+MESH:D018419,NHP
+MESH:D018420,APs
+MESH:D018450,pulmonary exacerbations
+MESH:D018455,PSD
+MESH:D018457,retained placenta
+MESH:D018458,abnormal conscious state
+MESH:D018459,lichen nitidis
+MESH:D018461,soft tissue abnormalities
+MESH:D018467,THERAPEUTIC TARGET
+MESH:D018487,decreased left ventricular output
+MESH:D018488,bone demineralization
+MESH:D018489,PAR
+MESH:D018496,hyperoxia
+MESH:D018497,right ventricular dysfunction
+MESH:D018500,NDI
+MESH:D018512,parasitemia
+MESH:D018549,primary organ dysfunction
+MESH:D018601,evil
+MESH:D018633,pulmonary valve atresia and stenosis
+MESH:D018636,hypoplastic left heart syndrome
+MESH:D018677,Hypoplastic and hypomineralized teeth
+MESH:D018702,filovirus infection
+MESH:D018746,inflammatory response
+MESH:D018754,ventricular dysfunction
+MESH:D018761,Men1 deficiency
+MESH:D018771,joint pains
+MESH:D018781,tension
+MESH:D018785,tricuspid valve atresia and stenosis
+MESH:D018798,Iron deficiency anemia
+MESH:D018804,dental hard tissue defects
+MESH:D018805,sepsis
+MESH:D018876,ENVIRONMENTAL
+MESH:D018877,Housing
+MESH:D018879,Premature Ventricular Complexes
+MESH:D018880,premature uterine contractions
+MESH:D018882,heat illness
+MESH:D018883,heat stroke
+MESH:D018886,associated
+MESH:D018901,peroxisomal dysfunction
+MESH:D018908,weakness
+MESH:D018917,ischaemic
+MESH:D018979,IBM
+MESH:D018980,WMS-IV
+MESH:D019042,muscle
+MESH:D019052,postnatal depression
+MESH:D019066,dysmorphic facies
+MESH:D019080,Cafe
+MESH:D019082,SLOS
+MESH:D019106,postoperative bleeding
+MESH:D019115,necrotizing fasciitis
+MESH:D019142,Ebola
+MESH:D019189,iron metabolism disorders
+MESH:D019190,volume overload
+MESH:D019226,oral and nasal ulcers
+MESH:D019263,dysthymia
+MESH:D019282,wasting
+MESH:D019283,Necrotising
+MESH:D019292,base deficit
+MESH:D019310,borrelial lymphocytoma
+MESH:D019318,mysterious
+MESH:D019337,hematopoietic malignancies
+MESH:D019446,endotoxemia
+MESH:D019457,chromosome breakage syndrome
+MESH:D019465,craniofacial abnormalities
+MESH:D019522,vaginal discharge
+MESH:D019547,low back and neck pain
+MESH:D019553,NNTB
+MESH:D019559,leak
+MESH:D019567,back problems
+MESH:D019571,right ventricular dysplasia
+MESH:D019572,retina
+MESH:D019575,cortical blindness
+MESH:D019578,Multiple impairments
+MESH:D019584,flash-backs
+MESH:D019586,ICP
+MESH:D019588,age
+MESH:D019636,neurologic conditions
+MESH:D019687,Uterine inversion
+MESH:D019693,autoimmune hepatitis
+MESH:D019694,chronic hepatitis B infection
+MESH:D019698,CHC
+MESH:D019701,post-D&C bleeding
+MESH:D019851,thrombophilia
+MESH:D019867,GBM
+MESH:D019896,Alpha-1 antitrypsin deficiency
+MESH:D019954,neurobehavioral impairment
+MESH:D019955,conduct disorder
+MESH:D019957,impaired social skills
+MESH:D019958,choriodecidual disruption
+MESH:D019962,insecure attachment
+MESH:D019964,mood disorders
+MESH:D019965,neurocognitive impairment
+MESH:D019966,Drug or alcohol abuse
+MESH:D019967,schizophrenia spectrum disorders
+MESH:D019968,gendered racism
+MESH:D019969,"cocaine, amphetamine"
+MESH:D019970,cocaine
+MESH:D019973,neurocognitive and behavioural problems
+MESH:D020018,psychosexual sequelae
+MESH:D020022,genetic anomalies
+MESH:D020031,herpes virus
+MESH:D020069,shoulder range was impaired
+MESH:D020078,neurogenic inflammation
+MESH:D020138,Hyperhomocysteinemia
+MESH:D020139,gastroschisis
+MESH:D020141,haemostasis disease
+MESH:D020147,blood coagulant factor XIII
+MESH:D020150,granuloma gravidarum
+MESH:D020151,protein C deficiency
+MESH:D020152,antithrombin III (ATIII)
+MESH:D020157,fatty acid transport disorder
+MESH:D020163,OTCD
+MESH:D020178,ST
+MESH:D020179,junctional zone abnormalities
+MESH:D020181,Obstructive Sleep Apnea
+MESH:D020183,sleep-related impairment
+MESH:D020190,juvenile myoclonic epilepsy
+MESH:D020191,foi mais
+MESH:D020192,MELF
+MESH:D020195,DECISION-
+MESH:D020196,neurological injury
+MESH:D020201,cerebellar hemorrhage
+MESH:D020202,intraparenchymal
+MESH:D020205,battle-
+MESH:D020210,cord complications
+MESH:D020212,Arteriopathy
+MESH:D020215,internal carotid artery dissection
+MESH:D020216,H/C
+MESH:D020217,vertebral artery dissection
+MESH:D020227,transverse and sigmoid sinus thrombosis
+MESH:D020233,hemiplegic
+MESH:D020234,Gait Impairment
+MESH:D020238,RECOGNITION
+MESH:D020241,WA
+MESH:D020243,ACA
+MESH:D020244,MCA PI
+MESH:D020246,venous thrombosis
+MESH:D020250,nausea and vomiting
+MESH:D020257,cardiac remodeling
+MESH:D020258,neurotoxic
+MESH:D020261,systemic organ damage
+MESH:D020263,damage
+MESH:D020268,MECPP
+MESH:D020271,neurologic disease
+MESH:D020274,impaired immunity
+MESH:D020275,group B Streptococcus (GBS
+MESH:D020277,chronic inflammatory
+MESH:D020279,impaired myelination
+MESH:D020288,choroid plexus cysts
+MESH:D020294,myasthenic
+MESH:D020295,brainstem compromise
+MESH:D020299,hypertensive and hemorrhagic complications
+MESH:D020300,brain hemorrhage
+MESH:D020301,vasospasm
+MESH:D020315,latex allergy
+MESH:D020323,habits
+MESH:D020325,Migraine with aura
+MESH:D020326,ECA
+MESH:D020329,ESSENTIAL
+MESH:D020330,Bell stage II
+MESH:D020336,spastic paraparesis
+MESH:D020343,hypertensive encephalopathy
+MESH:D020345,necrotizing enterocolitis
+MESH:D020370,osteoarthritis of the knee
+MESH:D020388,Duchenne muscular dystrophy
+MESH:D020389,EMD
+MESH:D020421,Vagus Nerve and Autonomic Nervous System
+MESH:D020423,MoM
+MESH:D020425,wrist drop
+MESH:D020426,sciatic nerve block
+MESH:D020427,drop in CPR
+MESH:D020434,Rectus sheath haematoma
+MESH:D020436,accessory finger(s)
+MESH:D020447,"sleep, eating, and sensory sensitivity problems"
+MESH:D020512,core body
+MESH:D020516,Erb's palsy
+MESH:D020520,venous infarction
+MESH:D020521,stroke
+MESH:D020528,primary-progressive MS
+MESH:D020529,relapsing-remitting MS
+MESH:D020567,fetal weight defect
+MESH:D020739,inherited metabolic disorders
+MESH:D020754,hepatopathy
+MESH:D020757,amaurosis fugax
+MESH:D020758,cord artery acidaemia
+MESH:D020759,OA
+MESH:D020763,genital condition
+MESH:D020766,embolic and atherosclerotic ischemic stroke/
+MESH:D020767,cerebral venous thrombosis
+MESH:D020773,daily dysfunction
+MESH:D020785,dural tap
+MESH:D020786,cerebral malformations
+MESH:D020790,Arginine vasopressin deficiency
+MESH:D020795,photophobia
+MESH:D020803,TDO
+MESH:D020804,Varicella-zoster
+MESH:D020817,Asperger's syndrome
+MESH:D020820,involuntary movement
+MESH:D020821,AR
+MESH:D020863,suprasellar tumor
+MESH:D020879,neuromuscular blockade
+MESH:D020886,somatosensory deficits
+MESH:D020896,hypovolemia
+MESH:D020914,disproportions
+MESH:D020918,body regions
+MESH:D020919,IAA
+MESH:D020920,NIDS
+MESH:D020922,START
+MESH:D020923,rapid eye movement
+MESH:D020925,hypoxic-ischemic lesions
+MESH:D020936,neonatal and infantile seizure
+MESH:D020945,Systemic lupus erythematosis
+MESH:D020961,DLB
+MESH:D020964,Blastocyst DNA Damage
+MESH:D020966,atrophic
+MESH:D020969,AP
+MESH:D021081,emotional dysregulation
+MESH:D021181,egg allergy
+MESH:D021183,Peanut allergy
+MESH:D021441,pancreatic ductal adenocarcinoma
+MESH:D021501,flank pain
+MESH:D021921,supravalvular aortic stenosis
+MESH:D022124,hyperammonemia
+MESH:D022125,lacerations
+MESH:D023341,chills
+MESH:D024182,uniparental disomy
+MESH:D024741,ventricular dilation or hypertrophy
+MESH:D024821,cardiometabolic disease
+MESH:D025063,chromosomal disorders
+MESH:D025064,sex chromosome aneuploidy
+MESH:D025861,"cardiac, respiratory, renal, hepatic, neurological, coagulation"
+MESH:D025981,Injuries to the hip and thigh
+MESH:D026681,Pyridoxine deficiency
+MESH:D028243,VI
+MESH:D028361,mitochondrial damage
+MESH:D029424,chronic obstructive pulmonary artery disease
+MESH:D029481,chronic bronchitis
+MESH:D029503,congenital ocular hypoplastic disease
+MESH:D030342,genetic and structural disorders
+MESH:D030361,HPV infection
+MESH:D030401,c-section delivery
+MESH:D031901,gestational complications
+MESH:D031954,NGAA
+MESH:D033461,hyperuricemia
+MESH:D034141,hypoalbuminemia
+MESH:D034161,pelvic pressure
+MESH:D034381,hearing loss
+MESH:D034721,systemic diseases
+MESH:D035583,Rare imprinting disorders
+MESH:D036821,HESCs
+MESH:D037801,claw disorders
+MESH:D038061,lower-limb rotation
+MESH:D038261,fibrinoid necrosis
+MESH:D040181,X-Chromosome
+MESH:D040701,acute pelvic symptoms
+MESH:D040921,traumatic stress
+MESH:D041781,cholestatic jaundice
+MESH:D041882,emphysematous change
+MESH:D042822,GCTA
+MESH:D042882,gallstones
+MESH:D043171,haemodynamic instability
+MESH:D043183,IBS
+MESH:D044342,maternal malnutrition
+MESH:D044343,overnutrition
+MESH:D044483,MCMH
+MESH:D044542,cardio-metabolic disorders
+MESH:D044584,ductal obstruction
+MESH:D044882,impaired glucose
+MESH:D044903,hyperinsulinemic
+MESH:D045169,severe acute maternal morbidity
+MESH:D045262,reticulocytosis
+MESH:D045602,steatorrhea
+MESH:D045729,pigs
+MESH:D045743,diffuse cutaneous SSc
+MESH:D045745,limiting longstanding illness
+MESH:D045822,Sigmoid Volvulus
+MESH:D045823,ileus
+MESH:D045888,trigeminal ganglion
+MESH:D045908,monkeypox
+MESH:D046088,unilateral posteromedial bowing of the tibia
+MESH:D046110,gestational hypertension
+MESH:D046150,Laron syndrome
+MESH:D046151,lingual impairment
+MESH:D046152,gastrointestinal stromal tumor
+MESH:D046349,HCP
+MESH:D046350,VP
+MESH:D046351,FECH
+MESH:D046449,abdominal wall defects
+MESH:D047489,PCC
+MESH:D047508,hepatic necrosis
+MESH:D047928,preterm birth
+MESH:D048070,fetal malnutrition
+MESH:D048089,calf diseases
+MESH:D048090,cMM Complex
+MESH:D048550,renal or hepatic insufficiency
+MESH:D048909,diabetic complications
+MESH:D048949,labor
+MESH:D048968,morning sickness
+MESH:D049188,prenatal myasthenia
+MESH:D049288,limb-girdle muscular dystrophy
+MESH:D049290,AB
+MESH:D049291,seroma
+MESH:D049310,SMBR
+MESH:D049913,secretion
+MESH:D049950,Primary Hyperparathyroidism
+MESH:D049970,dysthyroidism
+MESH:D050030,ectopy
+MESH:D050031,Hashimoto's thyroiditis
+MESH:D050032,post-partum hemorrhage
+MESH:D050033,Thyroid dysgenesis
+MESH:D050035,sexual violence
+MESH:D050171,dyslipidemia
+MESH:D050177,Overweight
+MESH:D050197,atherogenic
+MESH:D050336,Mulibrey Nanism syndrome
+MESH:D050497,stillbirth
+MESH:D050500,chronic pancreatitis
+MESH:D050723,fractures
+MESH:D050805,floating-Harbour syndrome
+MESH:D051270,Alarm
+MESH:D051271,medication-overuse headache
+MESH:D051298,post-traumatic headache
+MESH:D051299,PDPH
+MESH:D051303,trigeminal autonomic cephalalgias
+MESH:D051346,Labour Difficulty
+MESH:D051359,Hemophagocytic Lymphohistiocytosis
+MESH:D051436,chronic kidney disease
+MESH:D051437,renal failure
+MESH:D051556,neonatal hyperbilirubinemia
+MESH:D052016,mucositis
+MESH:D052018,bulimia nervosa
+MESH:D052065,vaginismus
+MESH:D052177,cystic lesions
+MESH:D052178,cephalopelvic disproportion
+MESH:D052256,PT
+MESH:D052439,lipid dysfunction
+MESH:D052456,HDL dysfunction
+MESH:D052476,APOs
+MESH:D052517,sulfatase deficiency
+MESH:D052536,Sphingomyelins
+MESH:D052556,NPC
+MESH:D052582,flexor hallucis longus
+MESH:D052858,"bladder, bowel, prolapse,"
+MESH:D052878,urolithiasis
+MESH:D053040,Nephrolithiasis
+MESH:D053098,hypocalcemic
+MESH:D053120,Pulmonary aspiration
+MESH:D053158,nycturia
+MESH:D053159,dysuria
+MESH:D053201,overactive
+MESH:D053202,Urge Urinary Incontinence
+MESH:D053307,TRIAC
+MESH:D053358,CST IV
+MESH:D053421,vibration
+MESH:D053565,Hypercalciuria
+MESH:D053578,dANC
+MESH:D053589,nuchal translucency
+MESH:D053591,REFERENCES
+MESH:D053608,stupor
+MESH:D053609,lethargy
+MESH:D053632,SCID-IV
+MESH:D053713,non-obstructive azoospermia
+MESH:D053717,MV
+MESH:D053821,"cardiovascular, diabetes, infection"
+MESH:D054019,immune reconstitution syndrome
+MESH:D054038,posterior reversible encephalopathy syndrome
+MESH:D054058,acute coronary syndrome
+MESH:D054062,vision and hearing impairment
+MESH:D054066,NK cell-deficient
+MESH:D054067,DPD
+MESH:D054068,livedo reticularis
+MESH:D054069,CAD deficiency
+MESH:D054078,IGDs
+MESH:D054079,(lymphatic) vascular malformations
+MESH:D054081,neuronal migration error
+MESH:D054082,lissencephaly
+MESH:D054091,periventricular lesions
+MESH:D054092,persistent foramen ovale
+MESH:D054098,alloimmune thrombocytopenia
+MESH:D054144,FA
+MESH:D054179,hereditary angioedema
+MESH:D054198,myeloid and lymphoid acute leukemias
+MESH:D054218,T-cell acute lymphoblastic leukemia
+MESH:D054219,PVE
+MESH:D054220,Abnormal Cortical Development
+MESH:D054221,subcortical band heterotopia
+MESH:D054312,Buruli ulcer
+MESH:D054318,impaired brachial artery flow-
+MESH:D054438,Philadelphia-negative myeloproliferative neoplasms
+MESH:D054463,Tai Chi
+MESH:D054537,AV canal
+MESH:D054549,hepatocellular ballooning degeneration
+MESH:D054556,venous thromboembolism.1
+MESH:D054559,hyperphosphatemia
+MESH:D054877,4P
+MESH:D054880,AGA
+MESH:D054882,POR deficiency
+MESH:D054972,disorders of movement and posture
+MESH:D054975,PHS
+MESH:D054990,broncho-pulmonary dysplasia
+MESH:D055008,black diseases
+MESH:D055031,graft dysfunction
+MESH:D055090,Tracheomalacia
+MESH:D055111,Uteronic fails
+MESH:D055113,chronic periodontitis
+MESH:D055191,neuraxial blockade
+MESH:D055370,chronic pulmonary disorder
+MESH:D055371,acute lung injury
+MESH:D055397,ventilation-induced lung injury
+MESH:D055496,neurogenic bowel dysfunction
+MESH:D055499,catheter-associated infections
+MESH:D055501,inflammatory macrophages
+MESH:D055577,AC
+MESH:D055589,graft loss
+MESH:D055613,pulmonary nodule
+MESH:D055652,white and gray matter abnormalities
+MESH:D055677,refeeding syndrome
+MESH:D055752,"pancreatic, gastric, hepatocellular, and small cell lung cancers"
+MESH:D055947,Loeys-Dietz syndrome
+MESH:D055948,sarcopenia
+MESH:D055949,vasa previa
+MESH:D055954,endothelial cell dysfunction
+MESH:D055956,neurofibrillary tangles
+MESH:D055959,disc
+MESH:D055985,latent tuberculosis
+MESH:D056128,abdominal obesity
+MESH:D056151,congenital pulmonary airway malformation
+MESH:D056266,EMPs
+MESH:D056304,genu valgum
+MESH:D056486,liver function abnormalities
+MESH:D056586,acute chest syndrome
+MESH:D056587,multisystemic damage
+MESH:D056647,Systemic Vasculitides
+MESH:D056650,vulvodynia
+MESH:D056660,autoinflammatory diseases
+MESH:D056684,yellow nail syndrome
+MESH:D056730,SRS
+MESH:D056731,Leprechaunism
+MESH:D056733,NAME OF LAST CHILD
+MESH:D056735,ALPS
+MESH:D056770,NS
+MESH:D056784,white matter lesions
+MESH:D056806,UC
+MESH:D056824,percutaneous central venous catheter (PCVC) obstruction
+MESH:D056828,ESTROGEN
+MESH:D056829,HAE type 1
+MESH:D056844,renal colic
+MESH:D056887,pelvic prolapse
+MESH:D056889,Barth's syndrome
+MESH:D056988,ALL
+MESH:D056989,ILF
+MESH:D057049,thrombotic microangiopathies
+MESH:D057085,tooth wear
+MESH:D057092,geographic atrophy
+MESH:D057112,perforation
+MESH:D057130,dysplasia of the adjacent retina
+MESH:D057165,FI
+MESH:D057178,PPA
+MESH:D057180,familial diseases
+MESH:D057215,dysmorphic
+MESH:D057765,EE
+MESH:D057772,vascular damage
+MESH:D057868,anastomotic leaks
+MESH:D057873,implantation
+MESH:D057885,triploidy
+MESH:D057887,incisor defects
+MESH:D057896,stretch injury
+MESH:D058065,diabetic cardiomyopathy
+MESH:D058066,papillomatous
+MESH:D058069,neglect
+MESH:D058186,acute kidney injury
+MESH:D058225,senile plaques
+MESH:D058226,atherosclerotic plaques
+MESH:D058246,pre-
+MESH:D058249,BHD
+MESH:D058345,subclinical hypothyroidism
+MESH:D058365,invasive candidiasis
+MESH:D058426,stone formation
+MESH:D058437,retinopathy
+MESH:D058497,OTHER FACTORS
+MESH:D058529,UA-A
+MESH:D058531,sex reversal
+MESH:D058533,DSD
+MESH:D058535,hyperechogenic bowel
+MESH:D058536,pyelectasis
+MESH:D058540,callosal agenesis
+MESH:D058565,ventriculitis
+MESH:D058617,GAC
+MESH:D058625,end-stage liver disease
+MESH:D058627,macrocephaly
+MESH:D058729,"cardiac, cerebrovascular, and peripheral arterial disease"
+MESH:D058736,IUD
+MESH:D058745,fibrous band
+MESH:D058747,CHARGE
+MESH:D058866,osteoporotic fracture
+MESH:D058922,inflammatory breast diseases
+MESH:D059226,somatic pain
+MESH:D059245,transient tachypnea of the newborn
+MESH:D059246,tachypnea
+MESH:D059345,"arterial, venous, or small vessel thrombosis"
+MESH:D059347,cardio-vascular and renal
+MESH:D059348,peripheral nerve injuries
+MESH:D059350,chronic pain
+MESH:D059352,musculoskeletal pain
+MESH:D059373,breast pain
+MESH:D059388,SFH
+MESH:D059411,lower urinary tract symptoms
+MESH:D059413,intraabdominal bleeding
+MESH:D059445,physical violence
+MESH:D059446,LAAPD
+MESH:D059466,white coat syndrome
+MESH:D059468,Mask leakage
+MESH:D059606,polydipsia
+MESH:D059786,karyotype
+MESH:D059787,acute pain
+MESH:D059952,pelvic floor damage
+MESH:D060048,distal femoral epiphysis
+MESH:D060050,stable disease
+MESH:D060085,co-morbidities
+MESH:D060437,artificial
+MESH:D060467,uterine artery resistance
+MESH:D060705,dyscalculia
+MESH:D060725,rupture of gravid uterus
+MESH:D060737,non-reproductive disorders
+MESH:D060825,neuromotor impairment
+MESH:D061085,agenesis of the corpus callosum
+MESH:D061206,Micrometastasis
+MESH:D061219,FGA
+MESH:D061285,eighth-nerve paralysis
+MESH:D061325,breast tenderness
+MESH:D061387,chlamydial infection
+MESH:D061686,premature ejaculation
+MESH:D062027,childhood illnesses
+MESH:D062688,Condyloma
+MESH:D062706,stage of labour
+MESH:D062787,overdose
+MESH:D062788,adenomyosis
+MESH:D063129,dysfunctional parenting behavior
+MESH:D063130,maternal death
+MESH:D063173,micro-/retrognathia
+MESH:D063192,heterotopic pregnancy
+MESH:D063425,binge drinking
+MESH:D063466,pulmonary aspiration of gastric content
+MESH:D063646,carcinogenesis
+MESH:D063647,central nervous system and skeletal abnormalities
+MESH:D063726,parasitosis
+MESH:D063730,vitamin D-deficient) rickets
+MESH:D063766,infants
+MESH:D063806,uterine tenderness
+MESH:D063926,allergic or inflammatory symptoms
+MESH:D064090,intraocular calcifications
+MESH:D064129,IDSMB
+MESH:D064386,Ankle Fracture
+MESH:D064420,toxicity
+MESH:D064726,CoNS
+MESH:D064752,myocardial remodelling
+MESH:D064793,teratogenesis
+MESH:D064806,Dysbiosis
+MESH:D064927,tick bite
+MESH:D065167,interstitial ectopic pregnancy
+MESH:D065172,ovarian pregnancy
+MESH:D065173,Cornual Ectopic Pregnancy
+MESH:D065227,transfusion
+MESH:D065290,acute-on-chronic liver failure
+MESH:D065309,ASCUS
+MESH:D065311,adenocarcinoma in situ
+MESH:D065446,dysphoric disorder
+MESH:D065606,Hawthorne effect
+MESH:D065626,nonalcoholic fatty liver disease
+MESH:D065627,heritable diseases
+MESH:D065630,congenital diaphragmatic hernia
+MESH:D065631,allergic rhinitis
+MESH:D065632,chikungunya and Lassa fever
+MESH:D065634,leakage of amniotic fluid
+MESH:D065666,uteroplacental vascular insufficiency
+MESH:D065703,apoptosis
+MESH:D065706,polymicrogyria
+MESH:D065708,porencephaly
+MESH:D065766,P-aHUS
+MESH:D065886,neurodevelopmental defects
+MESH:D065906,hyperlactatemia
+MESH:D066087,neonatal death
+MESH:D066088,infant death
+MESH:D066126,cardiotoxicity
+MESH:D066253,vascular remodelling
+OMIM:102510,"CblC, D or F"
+OMIM:109730,aortic/pulmonary artery and valve anomalies
+OMIM:115650,CAP
+OMIM:138800,SRS
+OMIM:143470,GIFT
+OMIM:143890,FH
+OMIM:146850,immune suppression
+OMIM:150699,rupture of uterine leiomyoma during
+OMIM:157300,SR&MA
+OMIM:157600,mirror syndrome
+OMIM:157700,MVP
+OMIM:162000,autosomal dominant tubulointerstitial kidney disease
+OMIM:163000,congenital malformations
+OMIM:165800,OD
+OMIM:168600,LATE
+OMIM:176430,PCS
+OMIM:176500,FBD
+OMIM:188580,Thyrotoxic periodic paralysis
+OMIM:188890,cigarette abuse
+OMIM:191181,CCTS
+OMIM:211750,A-C
+OMIM:212500,arrhythmic
+OMIM:214110,FGD 2
+OMIM:217095,developmental interruptions
+OMIM:248310,Pf infections
+OMIM:252500,ICD-9-CM
+OMIM:261515,DBP
+OMIM:267430,RTD
+OMIM:271245,mortalidade infantil
+OMIM:275350,TC
+OMIM:300082,impairments in social information processing
+OMIM:300244,premature termination
+OMIM:300337,HMI
+OMIM:300831,CK
+OMIM:300850,90
+OMIM:300888,testicular enlargement
+OMIM:300894,adulthood diseases
+OMIM:300909,-ACE
+OMIM:309120,COMMENTS FROM REVIEWER
+OMIM:311050,NON
+OMIM:313000,ability
+OMIM:600001,congenital heart anomaly
+OMIM:601308,tumor suppressor
+OMIM:601696,RISK
+OMIM:603663,mental health disorders
+OMIM:603664,NFHS
+OMIM:603933,microvascular complications
+OMIM:604273,genetic defects of the mitochondrial ATP synthase
+OMIM:604595,CLF
+OMIM:605429,mAPNCU-1
+OMIM:606689,OPEN
+OMIM:607485,HDDD
+OMIM:608447,dysfunction in intimate relationships
+OMIM:608852,impaired pulmonary function
+OMIM:610141,CI
+OMIM:612348,active
+OMIM:612555,than
+OMIM:612624,END
+OMIM:612862,DVT
+OMIM:613485,LONG-TERM
+OMIM:613661,IPs
+OMIM:613675,MB
+OMIM:613680,Beaulieu
+OMIM:613784,AGE
+OMIM:613848,OI
+OMIM:613882,hypomagnesemia
+OMIM:614025,MGLL
+OMIM:614052,ATP synthase deficiency
+OMIM:614172,monocytopenia
+OMIM:614261,microcephaly capillary malformation syndrome
+OMIM:614298,CAP
+OMIM:614338,PL-CS
+OMIM:614389,RSA
+OMIM:614674,Menstrual cycle dysregulation
+OMIM:614756,behavioral and/or cognitive abnormalities
+OMIM:614878,immune dysregulation
+OMIM:614962,leptin
+OMIM:614963,morbidity
+OMIM:615206,conditions.11
+OMIM:615371,Neonatal pulmonary hypertension
+OMIM:615473,neonatal encephalopathy:17
+OMIM:615607,exIL-17
+OMIM:615722,Bosch-Boonstra-Schaaf optic atrophy syndrome
+OMIM:615774,oocyte quality and
+OMIM:615961,ALS
+OMIM:616098,37 weeks
+OMIM:616201,atrial or ventricular dysrhythmia
+OMIM:616268,Arboleda-Tham Syndrome
+OMIM:616669,"45, X"
+OMIM:616697,"intimate partner violence,69"
+OMIM:616920,congenital heart and brain malformations
+OMIM:616959,microcytosis
+OMIM:617025,NC
+OMIM:617237,"dissociation.49,50"
+OMIM:617404,congenital disabilities
